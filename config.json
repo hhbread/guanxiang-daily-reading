@@ -5,6 +5,7 @@
     "tagline": "每日易学、传统历法与东方哲学深度书单",
     "description": "一份克制而沉静的每日中文阅读书单，持续收录关于周易典籍、二十四节气、干支历法、古代天文与东方传统哲学的长文与权威文献，并附独立编者按与往期重温。",
     "domain": "https://du.zaxun.com",
+    "google_site_verification": "",
     "language": "zh-CN",
     "locale": "zh_CN",
     "author": "观象日读编辑室",
@@ -17,33 +18,44 @@
     ]
   },
   "ui_labels": {
-    "nav_home": "最新书单",
-    "nav_archive": "往期归档",
-    "nav_about": "关于本刊",
-    "nav_rss": "RSS 订阅",
-    "hero_eyebrow": "每日深度阅读精选",
-    "latest_edition_badge": "最新一期",
-    "recent_editions_heading": "近三十期书单导览",
-    "read_edition_cta": "阅读本期全文",
-    "editors_note_label": "编者按",
-    "read_source_cta": "阅读原文",
-    "reference_badge": "典籍参考",
-    "curated_badge": "本期精选",
+    "nav_home": "本刊总览",
+    "nav_archive": "全刊目录",
+    "nav_about": "编者记",
+    "nav_rss": "订阅源",
+    "hero_eyebrow": "东方经典与历法阅读周报体书单",
+    "latest_edition_badge": "当期新刊",
+    "recent_editions_heading": "编年书单流（近三十期）",
+    "read_edition_cta": "展卷细读本期",
+    "editors_note_label": "案头按语",
+    "read_source_cta": "前往原文出处",
+    "reference_badge": "典籍参证",
+    "curated_badge": "编选长文",
+    "toc_heading": "本期篇目速览",
+    "sidebar_about_heading": "卷首小记",
+    "sidebar_topics_heading": "常设主题脉络",
+    "sidebar_months_heading": "按月翻检",
     "revisit_heading": "往期重温 · 值得再读",
     "revisit_subtitle": "从七日前的往期书单中遴选重温篇目，在新的时令节点里重读旧文，常有别样体悟。",
     "prev_edition": "上一期",
     "next_edition": "下一期",
-    "archive_heading": "全部期次归档",
-    "archive_subtitle": "按时间顺序浏览《观象日读》已刊发的每一期精选书单。",
-    "about_heading": "关于《观象日读》",
-    "items_count_suffix": "篇精选阅读",
-    "first_featured_label": "首次收录日期",
+    "archive_heading": "全刊编年目录",
+    "archive_subtitle": "按年月翻检《观象日读》已刊发的每一期深度书单。",
+    "about_heading": "编者记 · 关于《观象日读》",
+    "items_count_suffix": "篇编选",
+    "first_featured_label": "初载于",
     "readme_web_label": "在线阅读版",
-    "readme_rss_label": "RSS 订阅源",
-    "readme_archive_label": "全部往期归档",
+    "readme_rss_label": "XML 订阅源",
+    "readme_archive_label": "全刊编年目录",
     "readme_recent_heading": "近 {limit} 期每日书单",
     "readme_about_heading": "关于本仓库",
-    "readme_about_body": "本仓库托管《观象日读》的编辑配置、每日书单数据与静态站点构建脚本。每期编发前均执行链接可用性校验，并为入选篇目配以独立编者按与权威典籍参考，便于静心阅读与长期归档。"
+    "readme_about_body": "本仓库托管《观象日读》的编辑配置、每日书单数据与静态站点构建脚本。每期编发前均执行链接可用性校验，并为入选篇目配以独立案头按语与权威典籍参证，便于静心阅读与长期归档。"
+  },
+  "routes": {
+    "issue_prefix": "issue",
+    "catalog_path": "/catalog/",
+    "colophon_path": "/colophon/",
+    "feed_path": "/feed.xml",
+    "style_path": "/static/journal.css"
   },
   "digest": {
     "min_items": 10,
@@ -76,7 +88,7 @@
     "enabled": true,
     "timeout_seconds": 12,
     "max_concurrency": 8,
-    "user_agent": "Mozilla/5.0 (compatible; GuanxiangDailyReading/1.0; +https://du.zaxun.com/about/)",
+    "user_agent": "Mozilla/5.0 (compatible; GuanxiangDailyReading/1.0; +https://du.zaxun.com/colophon/)",
     "login_url_patterns": [
       "/login",
       "/signin",
@@ -100,7 +112,7 @@
   "websub": {
     "hub_url": "https://pubsubhubbub.appspot.com/",
     "feed_urls": [
-      "https://du.zaxun.com/rss.xml"
+      "https://du.zaxun.com/feed.xml"
     ]
   },
   "authority_pool": [
