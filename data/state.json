@@ -2611,6 +2611,54 @@
       "impressions": 2,
       "revisit_count": 1,
       "last_revisit": "2026-11-30"
+    },
+    "https://jiawuzi.tistory.com/4": {
+      "url": "https://jiawuzi.tistory.com/4",
+      "title": "《十二地支六合详解：六组配对与合化原理》",
+      "topic": "干支历法",
+      "source_domain": "jiawuzi.tistory.com",
+      "editors_note": "地支六合，是子丑、寅亥、卯戌、辰酉、巳申、午未六组配对。读懂六合，先记六组配对，再看天干与五行的配合。合化之气能为我所用时，才是真合，否则只是表面相合。六组相合，各有各的脾气，性情与取象都不相同。合化须有天干引动，合而不化与合而化成，是两回事。",
+      "source_type": "inbox",
+      "first_seen": "2026-11-30",
+      "featured_dates": [
+        "2026-11-30"
+      ],
+      "revisit_dates": [],
+      "impressions": 1,
+      "revisit_count": 0,
+      "last_revisit": null
+    },
+    "https://jiawuzi.tistory.com/5": {
+      "url": "https://jiawuzi.tistory.com/5",
+      "title": "《纳音五行重要吗？先分清它是什么，再说它能干什么》",
+      "topic": "纳音五行",
+      "source_domain": "jiawuzi.tistory.com",
+      "editors_note": "纳音五行，是六十甲子的音律取象，每一柱都有自己的纳音。只知道自己是海中金命还不够，要看纳音与日主的配合。六十甲子的纳音口诀，是入门必须过的第一道关。纳音不能当作吉凶的标准，它是断命的辅助线索之一。纳音讲取象，剑锋金、海中金，各有自己的性情与意象。",
+      "source_type": "inbox",
+      "first_seen": "2026-12-01",
+      "featured_dates": [
+        "2026-12-01"
+      ],
+      "revisit_dates": [],
+      "impressions": 1,
+      "revisit_count": 0,
+      "last_revisit": null
+    },
+    "https://jiawuzi.tistory.com/6": {
+      "url": "https://jiawuzi.tistory.com/6",
+      "title": "《别只看生肖合不合，先对照这三件事再找贵人》",
+      "topic": "八字",
+      "source_domain": "jiawuzi.tistory.com",
+      "editors_note": "八字里的贵人来自哪，先看你喜什么，再看谁身上有。贵人相帮之时，往往悄无声息，事后回看才知是贵人。找贵人的方法，是先认清自己的喜用，再对照身边的人。喜用为印，贵人多在长辈师长；喜用为比劫，贵人多在同辈。别只看生肖合不合，贵人的取象要看五行与十神的配合。",
+      "source_type": "inbox",
+      "first_seen": "2026-12-02",
+      "featured_dates": [
+        "2026-12-02"
+      ],
+      "revisit_dates": [],
+      "impressions": 1,
+      "revisit_count": 0,
+      "last_revisit": null
     }
   },
   "issues": {
@@ -3083,12 +3131,12 @@
     "2026-11-21": {
       "date": "2026-11-21",
       "lead_title": "观象日读 · 2026-11-21",
-      "intro": "本期为《观象日读》2026-11-21 精选书单，共编录 10 篇围绕「八字、易学原典、生肖运势、节气历法」等主题的深度阅读篇目与权威文献。每篇均附独立编者按，方便读者按图索骥，在纷繁资讯之外保留一方沉静研读的案头天地。",
+      "intro": "本期为《观象日读》2026-11-21 精选书单，共编录 10 篇围绕「八字、易学原典、节气历法、生肖运势」等主题的深度阅读篇目与权威文献。每篇均附独立编者按，方便读者按图索骥，在纷繁资讯之外保留一方沉静研读的案头天地。",
       "topics": [
         "八字",
         "易学原典",
-        "生肖运势",
         "节气历法",
+        "生肖运势",
         "星座运势"
       ],
       "items": [
@@ -3105,14 +3153,14 @@
         },
         {
           "position": 2,
-          "url": "https://medium.com/@jiawuzi/%E5%A4%AA%E5%B2%81%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D-%E5%88%91%E5%A4%AA%E5%B2%81%E5%92%8C%E5%AE%B3%E5%A4%AA%E5%B2%81%E4%BA%86%E8%A6%81%E6%80%8E%E4%B9%88%E5%8A%9E-eab921030495",
-          "normalized_url": "https://medium.com/@jiawuzi/%E5%A4%AA%E5%B2%81%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D-%E5%88%91%E5%A4%AA%E5%B2%81%E5%92%8C%E5%AE%B3%E5%A4%AA%E5%B2%81%E4%BA%86%E8%A6%81%E6%80%8E%E4%B9%88%E5%8A%9E-eab921030495",
+          "url": "https://jiawuzi.wordpress.com/2026/11/21/太岁是什么意思？刑太岁和害太岁了要怎么办？/",
+          "normalized_url": "https://jiawuzi.wordpress.com/2026/11/21/太岁是什么意思？刑太岁和害太岁了要怎么办？/",
           "title": "《太岁是什么意思？刑太岁和害太岁了要怎么办？》",
           "topic": "八字",
-          "source_domain": "medium.com",
+          "source_domain": "jiawuzi.wordpress.com",
           "source_type": "inbox",
-          "editors_note": "刑太岁主口舌是非与小人，害太岁主暗耗与牵绊。太岁当头坐，无喜恐有祸，传统讲究趋吉避凶。化解太岁的方法，重在顺势而为、谨慎行事。犯太岁不必过分恐慌，先弄清是哪一种犯法，再谈应对。太岁是流年之君，一年一换，主一年的吉凶大势。",
-          "word_count": 110
+          "editors_note": "犯太岁不必过分恐慌，先弄清是哪一种犯法，再谈应对。化解太岁的方法，重在顺势而为、谨慎行事。太岁当头坐，无喜恐有祸，传统讲究趋吉避凶。刑太岁主口舌是非与小人，害太岁主暗耗与牵绊。犯太岁分值、刑、冲、破、害五种，各有不同的应对之法。",
+          "word_count": 114
         },
         {
           "position": 3,
@@ -3127,6 +3175,17 @@
         },
         {
           "position": 4,
+          "url": "https://medium.com/@jiawuzi/%E5%A4%AA%E5%B2%81%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D-%E5%88%91%E5%A4%AA%E5%B2%81%E5%92%8C%E5%AE%B3%E5%A4%AA%E5%B2%81%E4%BA%86%E8%A6%81%E6%80%8E%E4%B9%88%E5%8A%9E-eab921030495",
+          "normalized_url": "https://medium.com/@jiawuzi/%E5%A4%AA%E5%B2%81%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D-%E5%88%91%E5%A4%AA%E5%B2%81%E5%92%8C%E5%AE%B3%E5%A4%AA%E5%B2%81%E4%BA%86%E8%A6%81%E6%80%8E%E4%B9%88%E5%8A%9E-eab921030495",
+          "title": "《太岁是什么意思？刑太岁和害太岁了要怎么办？》",
+          "topic": "八字",
+          "source_domain": "medium.com",
+          "source_type": "inbox",
+          "editors_note": "刑太岁主口舌是非与小人，害太岁主暗耗与牵绊。太岁当头坐，无喜恐有祸，传统讲究趋吉避凶。化解太岁的方法，重在顺势而为、谨慎行事。犯太岁不必过分恐慌，先弄清是哪一种犯法，再谈应对。太岁是流年之君，一年一换，主一年的吉凶大势。",
+          "word_count": 110
+        },
+        {
+          "position": 5,
           "url": "https://www.pinterest.com/pin/1091489659728663832/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659728663832/",
           "title": "《太岁是什么意思？刑太岁和害太岁了要怎么办？》",
@@ -3135,17 +3194,6 @@
           "source_type": "inbox",
           "editors_note": "太岁是流年之君，一年一换，主一年的吉凶大势。犯太岁不必过分恐慌，先弄清是哪一种犯法，再谈应对。化解太岁的方法，重在顺势而为、谨慎行事。太岁当头坐，无喜恐有祸，传统讲究趋吉避凶。刑太岁主口舌是非与小人，害太岁主暗耗与牵绊。",
           "word_count": 110
-        },
-        {
-          "position": 5,
-          "url": "https://www.pinterest.com/pin/1091489659728663759/",
-          "normalized_url": "https://www.pinterest.com/pin/1091489659728663759/",
-          "title": "2026年11月21日今日好运老黄历｜十二生肖生活灵感",
-          "topic": "生肖运势",
-          "source_domain": "pinterest.com",
-          "source_type": "inbox",
-          "editors_note": "当日生肖运势以「积极」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是虎，当日行事可多顺着这份气运。按生肖分列的当日运势，先看整体气运，再对照自己的生肖细读。当日吉凶皆为参考，顺势而为即可，不必过分挂怀。按生肖对照当日宜忌，取其提醒，不必拘泥。",
-          "word_count": 123
         },
         {
           "position": 6,
@@ -3160,6 +3208,17 @@
         },
         {
           "position": 7,
+          "url": "https://www.pinterest.com/pin/1091489659728663759/",
+          "normalized_url": "https://www.pinterest.com/pin/1091489659728663759/",
+          "title": "2026年11月21日今日好运老黄历｜十二生肖生活灵感",
+          "topic": "生肖运势",
+          "source_domain": "pinterest.com",
+          "source_type": "inbox",
+          "editors_note": "当日生肖运势以「积极」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是虎，当日行事可多顺着这份气运。按生肖分列的当日运势，先看整体气运，再对照自己的生肖细读。当日吉凶皆为参考，顺势而为即可，不必过分挂怀。按生肖对照当日宜忌，取其提醒，不必拘泥。",
+          "word_count": 123
+        },
+        {
+          "position": 8,
           "url": "https://www.pinterest.com/pin/1091489659728663799/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659728663799/",
           "title": "2026年11月21日星座运势｜十二星座生活一览",
@@ -3168,17 +3227,6 @@
           "source_type": "inbox",
           "editors_note": "当日星座运势以「收着火候、说清需求、核对细节」点题，把情绪、行事与人际的提醒一次说清。按星座分列的当日运势，先看大势，再对照自己的星座细读。榜上所列皆为当日参考，取其提醒即可，不必拘泥一字一句。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
           "word_count": 125
-        },
-        {
-          "position": 8,
-          "url": "https://jiawuzi.wordpress.com/2026/11/21/太岁是什么意思？刑太岁和害太岁了要怎么办？/",
-          "normalized_url": "https://jiawuzi.wordpress.com/2026/11/21/太岁是什么意思？刑太岁和害太岁了要怎么办？/",
-          "title": "《太岁是什么意思？刑太岁和害太岁了要怎么办？》",
-          "topic": "八字",
-          "source_domain": "jiawuzi.wordpress.com",
-          "source_type": "inbox",
-          "editors_note": "犯太岁不必过分恐慌，先弄清是哪一种犯法，再谈应对。化解太岁的方法，重在顺势而为、谨慎行事。太岁当头坐，无喜恐有祸，传统讲究趋吉避凶。刑太岁主口舌是非与小人，害太岁主暗耗与牵绊。犯太岁分值、刑、冲、破、害五种，各有不同的应对之法。",
-          "word_count": 114
         },
         {
           "position": 9,
@@ -3205,8 +3253,8 @@
       ],
       "revisit_items": [],
       "total_words": 1436,
-      "content_hash": "f8e9618ee45d7f2a",
-      "updated_at": "2026-12-08T14:25:47Z"
+      "content_hash": "ca256cc0f7392848",
+      "updated_at": "2026-12-08T14:30:38Z"
     },
     "2026-11-22": {
       "date": "2026-11-22",
@@ -3885,7 +3933,7 @@
         "文博典藏",
         "易学原典",
         "生肖运势",
-        "星座运势"
+        "东方哲学"
       ],
       "items": [
         {
@@ -3956,14 +4004,14 @@
         },
         {
           "position": 7,
-          "url": "https://jiawuzi.substack.com/p/872",
-          "normalized_url": "https://jiawuzi.substack.com/p/872",
+          "url": "https://jiawuzi.tistory.com/1",
+          "normalized_url": "https://jiawuzi.tistory.com/1",
           "title": "《八字姻缘分析，如何通过八字看自己的婚姻感情？》",
           "topic": "八字",
-          "source_domain": "jiawuzi.substack.com",
+          "source_domain": "jiawuzi.tistory.com",
           "source_type": "inbox",
-          "editors_note": "姻缘的好坏，不仅看星的旺衰，还要看大运是否引动。婚姻感情的取象，要落在具体的星与宫位上，不可空谈。八字能看姻缘的缘分深浅与早晚，关键在星宫配合。八字看姻缘，先看配偶星，再看夫妻宫，两个位置合参。男命以财星为妻星，女命以官杀为夫星，是看姻缘的起点。",
-          "word_count": 123
+          "editors_note": "八字看姻缘，先看配偶星，再看夫妻宫，两个位置合参。八字能看姻缘的缘分深浅与早晚，关键在星宫配合。婚姻感情的取象，要落在具体的星与宫位上，不可空谈。姻缘的好坏，不仅看星的旺衰，还要看大运是否引动。夫妻宫逢合逢冲，主感情的聚散与波动。",
+          "word_count": 115
         },
         {
           "position": 8,
@@ -3978,6 +4026,17 @@
         },
         {
           "position": 9,
+          "url": "https://jiawuzi.substack.com/p/872",
+          "normalized_url": "https://jiawuzi.substack.com/p/872",
+          "title": "《八字姻缘分析，如何通过八字看自己的婚姻感情？》",
+          "topic": "八字",
+          "source_domain": "jiawuzi.substack.com",
+          "source_type": "inbox",
+          "editors_note": "姻缘的好坏，不仅看星的旺衰，还要看大运是否引动。婚姻感情的取象，要落在具体的星与宫位上，不可空谈。八字能看姻缘的缘分深浅与早晚，关键在星宫配合。八字看姻缘，先看配偶星，再看夫妻宫，两个位置合参。男命以财星为妻星，女命以官杀为夫星，是看姻缘的起点。",
+          "word_count": 123
+        },
+        {
+          "position": 10,
           "url": "https://www.pinterest.com/pin/1091489659729149462/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729149462/",
           "title": "《八字姻缘分析，如何通过八字看自己的婚姻感情？》",
@@ -3988,7 +4047,7 @@
           "word_count": 123
         },
         {
-          "position": 10,
+          "position": 11,
           "url": "https://www.pinterest.com/pin/1091489659729149342/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729149342/",
           "title": "2026年11月27日今日好运老黄历｜十二生肖生活灵感",
@@ -3997,17 +4056,6 @@
           "source_type": "inbox",
           "editors_note": "当日生肖运势以「敬意」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是猴，幸运数字为4，行事可多顺着这份气运。按生肖分列的当日运势，先看整体气运，再对照自己的生肖细读。当日吉凶皆为参考，顺势而为即可，不必过分挂怀。按生肖对照当日宜忌，取其提醒，不必拘泥。",
           "word_count": 128
-        },
-        {
-          "position": 11,
-          "url": "https://www.pinterest.com/pin/1091489659729149401/",
-          "normalized_url": "https://www.pinterest.com/pin/1091489659729149401/",
-          "title": "2026年11月27日星座运势｜十二星座生活一览",
-          "topic": "星座运势",
-          "source_domain": "pinterest.com",
-          "source_type": "inbox",
-          "editors_note": "当日星座运势以「边界、缓冲、小确幸」点题，把情绪、行事与人际的提醒一次说清。按星座分列的当日运势，先看大势，再对照自己的星座细读。榜上所列皆为当日参考，取其提醒即可，不必拘泥一字一句。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
-          "word_count": 120
         },
         {
           "position": 12,
@@ -4022,14 +4070,14 @@
         },
         {
           "position": 13,
-          "url": "https://jiawuzi.tistory.com/1",
-          "normalized_url": "https://jiawuzi.tistory.com/1",
-          "title": "《八字姻缘分析，如何通过八字看自己的婚姻感情？》",
-          "topic": "八字",
-          "source_domain": "jiawuzi.tistory.com",
+          "url": "https://www.pinterest.com/pin/1091489659729149401/",
+          "normalized_url": "https://www.pinterest.com/pin/1091489659729149401/",
+          "title": "2026年11月27日星座运势｜十二星座生活一览",
+          "topic": "星座运势",
+          "source_domain": "pinterest.com",
           "source_type": "inbox",
-          "editors_note": "八字看姻缘，先看配偶星，再看夫妻宫，两个位置合参。八字能看姻缘的缘分深浅与早晚，关键在星宫配合。婚姻感情的取象，要落在具体的星与宫位上，不可空谈。姻缘的好坏，不仅看星的旺衰，还要看大运是否引动。夫妻宫逢合逢冲，主感情的聚散与波动。",
-          "word_count": 115
+          "editors_note": "当日星座运势以「边界、缓冲、小确幸」点题，把情绪、行事与人际的提醒一次说清。按星座分列的当日运势，先看大势，再对照自己的星座细读。榜上所列皆为当日参考，取其提醒即可，不必拘泥一字一句。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
+          "word_count": 120
         },
         {
           "position": 14,
@@ -4073,8 +4121,8 @@
         }
       ],
       "total_words": 2430,
-      "content_hash": "d3eaaab3d8a81274",
-      "updated_at": "2026-12-08T14:23:57Z"
+      "content_hash": "9491add15f83e1be",
+      "updated_at": "2026-12-08T14:30:38Z"
     },
     "2026-11-28": {
       "date": "2026-11-28",
@@ -4085,7 +4133,7 @@
         "易学原典",
         "东方哲学",
         "八字",
-        "生肖运势"
+        "易学概论"
       ],
       "items": [
         {
@@ -4156,14 +4204,14 @@
         },
         {
           "position": 7,
-          "url": "https://jiawuzi.substack.com/p/dc4",
-          "normalized_url": "https://jiawuzi.substack.com/p/dc4",
+          "url": "https://jiawuzi.tistory.com/2",
+          "normalized_url": "https://jiawuzi.tistory.com/2",
           "title": "《易惹是非的家居风水：先看这四处，再讲三招化解》",
           "topic": "风水",
-          "source_domain": "jiawuzi.substack.com",
+          "source_domain": "jiawuzi.tistory.com",
           "source_type": "inbox",
-          "editors_note": "家里的布局影响气场，气场不顺，人与人之间也容易生摩擦。是非的根源未必在人，有时在宅，调宅便是调人和。三招化解，落点都在日常可动的地方，实用而不玄虚。家居风水里，总犯口舌是非，往往先从家里的四处说起。门、窗、角、镜的位置摆得不顺，是非便容易找上门。",
-          "word_count": 123
+          "editors_note": "家居风水里，总犯口舌是非，往往先从家里的四处说起。三招化解，落点都在日常可动的地方，实用而不玄虚。是非的根源未必在人，有时在宅，调宅便是调人和。家里的布局影响气场，气场不顺，人与人之间也容易生摩擦。化解是非的风水，讲究先对照、再调整，次第分明。",
+          "word_count": 122
         },
         {
           "position": 8,
@@ -4178,6 +4226,17 @@
         },
         {
           "position": 9,
+          "url": "https://jiawuzi.substack.com/p/dc4",
+          "normalized_url": "https://jiawuzi.substack.com/p/dc4",
+          "title": "《易惹是非的家居风水：先看这四处，再讲三招化解》",
+          "topic": "风水",
+          "source_domain": "jiawuzi.substack.com",
+          "source_type": "inbox",
+          "editors_note": "家里的布局影响气场，气场不顺，人与人之间也容易生摩擦。是非的根源未必在人，有时在宅，调宅便是调人和。三招化解，落点都在日常可动的地方，实用而不玄虚。家居风水里，总犯口舌是非，往往先从家里的四处说起。门、窗、角、镜的位置摆得不顺，是非便容易找上门。",
+          "word_count": 123
+        },
+        {
+          "position": 10,
           "url": "https://jiawuzi.mystrikingly.com/blog/35a23fffeaa",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/35a23fffeaa",
           "title": "《八字姻缘分析，如何通过八字看自己的婚姻感情？》",
@@ -4188,7 +4247,7 @@
           "word_count": 117
         },
         {
-          "position": 10,
+          "position": 11,
           "url": "https://www.pinterest.com/pin/1091489659729225877/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729225877/",
           "title": "《易惹是非的家居风水：先看这四处，再讲三招化解》",
@@ -4197,17 +4256,6 @@
           "source_type": "inbox",
           "editors_note": "门、窗、角、镜的位置摆得不顺，是非便容易找上门。家居风水里，总犯口舌是非，往往先从家里的四处说起。三招化解，落点都在日常可动的地方，实用而不玄虚。是非的根源未必在人，有时在宅，调宅便是调人和。家里的布局影响气场，气场不顺，人与人之间也容易生摩擦。",
           "word_count": 123
-        },
-        {
-          "position": 11,
-          "url": "https://www.pinterest.com/pin/1091489659729225790/",
-          "normalized_url": "https://www.pinterest.com/pin/1091489659729225790/",
-          "title": "2026年11月28日今日好运老黄历｜十二生肖生活灵感",
-          "topic": "生肖运势",
-          "source_domain": "pinterest.com",
-          "source_type": "inbox",
-          "editors_note": "当日生肖运势以「清爽」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是羊，幸运数字为1，行事可多顺着这份气运。十二生肖各有当日的取象，先看大势，再对照自家生肖的细节翻看。榜上所列皆为当日参考，取其提醒即可，不必拘泥一字一句。",
-          "word_count": 113
         },
         {
           "position": 12,
@@ -4222,6 +4270,17 @@
         },
         {
           "position": 13,
+          "url": "https://www.pinterest.com/pin/1091489659729225790/",
+          "normalized_url": "https://www.pinterest.com/pin/1091489659729225790/",
+          "title": "2026年11月28日今日好运老黄历｜十二生肖生活灵感",
+          "topic": "生肖运势",
+          "source_domain": "pinterest.com",
+          "source_type": "inbox",
+          "editors_note": "当日生肖运势以「清爽」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是羊，幸运数字为1，行事可多顺着这份气运。十二生肖各有当日的取象，先看大势，再对照自家生肖的细节翻看。榜上所列皆为当日参考，取其提醒即可，不必拘泥一字一句。",
+          "word_count": 113
+        },
+        {
+          "position": 14,
           "url": "https://www.pinterest.com/pin/1091489659729225847/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729225847/",
           "title": "2026年11月28日星座运势｜十二星座生活一览",
@@ -4230,17 +4289,6 @@
           "source_type": "inbox",
           "editors_note": "当日星座运势以「行动力、边界感、小确幸」点题，把情绪、行事与人际的提醒一次说清。十二星座各有当日的重点，先看大势，再对照自己的星座细看。运势所示皆为当日参考，重在提醒，不必当作定数。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
           "word_count": 119
-        },
-        {
-          "position": 14,
-          "url": "https://jiawuzi.tistory.com/2",
-          "normalized_url": "https://jiawuzi.tistory.com/2",
-          "title": "《易惹是非的家居风水：先看这四处，再讲三招化解》",
-          "topic": "风水",
-          "source_domain": "jiawuzi.tistory.com",
-          "source_type": "inbox",
-          "editors_note": "家居风水里，总犯口舌是非，往往先从家里的四处说起。三招化解，落点都在日常可动的地方，实用而不玄虚。是非的根源未必在人，有时在宅，调宅便是调人和。家里的布局影响气场，气场不顺，人与人之间也容易生摩擦。化解是非的风水，讲究先对照、再调整，次第分明。",
-          "word_count": 122
         }
       ],
       "revisit_items": [
@@ -4273,8 +4321,8 @@
         }
       ],
       "total_words": 2478,
-      "content_hash": "ea0c655bd1207118",
-      "updated_at": "2026-12-08T14:23:59Z"
+      "content_hash": "45d43c5283772f23",
+      "updated_at": "2026-12-08T14:30:38Z"
     },
     "2026-11-29": {
       "date": "2026-11-29",
@@ -4356,14 +4404,14 @@
         },
         {
           "position": 7,
-          "url": "https://jiawuzi.substack.com/p/9c3",
-          "normalized_url": "https://jiawuzi.substack.com/p/9c3",
+          "url": "https://jiawuzi.tistory.com/3",
+          "normalized_url": "https://jiawuzi.tistory.com/3",
           "title": "《女命七杀多好不好？七杀是什么意思？》",
           "topic": "八字",
-          "source_domain": "jiawuzi.substack.com",
+          "source_domain": "jiawuzi.tistory.com",
           "source_type": "inbox",
-          "editors_note": "七杀有制化为权柄，主事业与担当，古称杀印相生。判断七杀的好坏，要先对照三件事，再下结论。七杀的性情刚烈，行运引动之时，变化也来得最快。七杀是十神之一，主压力、挑战与行动力，是把双刃剑。女命七杀多，先看七杀有制还是无制，有制则为权，无制则为压。",
-          "word_count": 121
+          "editors_note": "七杀是十神之一，主压力、挑战与行动力，是把双刃剑。七杀的性情刚烈，行运引动之时，变化也来得最快。判断七杀的好坏，要先对照三件事，再下结论。七杀有制化为权柄，主事业与担当，古称杀印相生。七杀多不等于命不好，关键看制化与日主的强弱。",
+          "word_count": 114
         },
         {
           "position": 8,
@@ -4378,6 +4426,17 @@
         },
         {
           "position": 9,
+          "url": "https://jiawuzi.substack.com/p/9c3",
+          "normalized_url": "https://jiawuzi.substack.com/p/9c3",
+          "title": "《女命七杀多好不好？七杀是什么意思？》",
+          "topic": "八字",
+          "source_domain": "jiawuzi.substack.com",
+          "source_type": "inbox",
+          "editors_note": "七杀有制化为权柄，主事业与担当，古称杀印相生。判断七杀的好坏，要先对照三件事，再下结论。七杀的性情刚烈，行运引动之时，变化也来得最快。七杀是十神之一，主压力、挑战与行动力，是把双刃剑。女命七杀多，先看七杀有制还是无制，有制则为权，无制则为压。",
+          "word_count": 121
+        },
+        {
+          "position": 10,
           "url": "https://jiawuzi.mystrikingly.com/blog/9bcccc48596",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/9bcccc48596",
           "title": "《女命七杀多好不好？七杀是什么意思？》",
@@ -4388,7 +4447,7 @@
           "word_count": 121
         },
         {
-          "position": 10,
+          "position": 11,
           "url": "https://www.pinterest.com/pin/1091489659729313715/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729313715/",
           "title": "《女命七杀多好不好？七杀是什么意思？》",
@@ -4397,17 +4456,6 @@
           "source_type": "inbox",
           "editors_note": "判断七杀的好坏，要先对照三件事，再下结论。七杀的性情刚烈，行运引动之时，变化也来得最快。七杀是十神之一，主压力、挑战与行动力，是把双刃剑。女命七杀多，先看七杀有制还是无制，有制则为权，无制则为压。七杀多不等于命不好，关键看制化与日主的强弱。",
           "word_count": 120
-        },
-        {
-          "position": 11,
-          "url": "https://www.pinterest.com/pin/1091489659729313592/",
-          "normalized_url": "https://www.pinterest.com/pin/1091489659729313592/",
-          "title": "2026年11月29日今日好运老黄历｜十二生肖生活灵感",
-          "topic": "生肖运势",
-          "source_domain": "pinterest.com",
-          "source_type": "inbox",
-          "editors_note": "当日生肖运势以「真诚」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是马，幸运数字为3，行事可多顺着这份气运。十二个生肖的当日运势各有侧重，先看大势，再看自家生肖的提醒。运势所示皆为当日参考，重在提醒，不必当作定数。吉时吉日因人而异，翻看时重在取其提醒。",
-          "word_count": 128
         },
         {
           "position": 12,
@@ -4422,6 +4470,17 @@
         },
         {
           "position": 13,
+          "url": "https://www.pinterest.com/pin/1091489659729313592/",
+          "normalized_url": "https://www.pinterest.com/pin/1091489659729313592/",
+          "title": "2026年11月29日今日好运老黄历｜十二生肖生活灵感",
+          "topic": "生肖运势",
+          "source_domain": "pinterest.com",
+          "source_type": "inbox",
+          "editors_note": "当日生肖运势以「真诚」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是马，幸运数字为3，行事可多顺着这份气运。十二个生肖的当日运势各有侧重，先看大势，再看自家生肖的提醒。运势所示皆为当日参考，重在提醒，不必当作定数。吉时吉日因人而异，翻看时重在取其提醒。",
+          "word_count": 128
+        },
+        {
+          "position": 14,
           "url": "https://www.pinterest.com/pin/1091489659729313656/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729313656/",
           "title": "2026年11月29日星座运势｜十二星座生活一览",
@@ -4430,17 +4489,6 @@
           "source_type": "inbox",
           "editors_note": "当日星座运势以「节奏校准、承诺兑现、务实收尾」点题，把情绪、行事与人际的提醒一次说清。十二个星座的当日运势各有侧重，先看整体，再看自己的星座。当日吉凶皆为参考，顺势而为即可，不必过分挂怀。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
           "word_count": 122
-        },
-        {
-          "position": 14,
-          "url": "https://jiawuzi.tistory.com/3",
-          "normalized_url": "https://jiawuzi.tistory.com/3",
-          "title": "《女命七杀多好不好？七杀是什么意思？》",
-          "topic": "八字",
-          "source_domain": "jiawuzi.tistory.com",
-          "source_type": "inbox",
-          "editors_note": "七杀是十神之一，主压力、挑战与行动力，是把双刃剑。七杀的性情刚烈，行运引动之时，变化也来得最快。判断七杀的好坏，要先对照三件事，再下结论。七杀有制化为权柄，主事业与担当，古称杀印相生。七杀多不等于命不好，关键看制化与日主的强弱。",
-          "word_count": 114
         }
       ],
       "revisit_items": [
@@ -4473,8 +4521,8 @@
         }
       ],
       "total_words": 2438,
-      "content_hash": "38e788a49ab32759",
-      "updated_at": "2026-12-08T14:24:00Z"
+      "content_hash": "1ed908fd5a07918d",
+      "updated_at": "2026-12-08T14:30:38Z"
     },
     "2026-11-30": {
       "date": "2026-11-30",
@@ -4485,7 +4533,7 @@
         "东方哲学",
         "节气历法",
         "生肖运势",
-        "星座运势"
+        "易学原典"
       ],
       "items": [
         {
@@ -4556,6 +4604,17 @@
         },
         {
           "position": 7,
+          "url": "https://jiawuzi.tistory.com/4",
+          "normalized_url": "https://jiawuzi.tistory.com/4",
+          "title": "《十二地支六合详解：六组配对与合化原理》",
+          "topic": "干支历法",
+          "source_domain": "jiawuzi.tistory.com",
+          "source_type": "inbox",
+          "editors_note": "地支六合，是子丑、寅亥、卯戌、辰酉、巳申、午未六组配对。读懂六合，先记六组配对，再看天干与五行的配合。合化之气能为我所用时，才是真合，否则只是表面相合。六组相合，各有各的脾气，性情与取象都不相同。合化须有天干引动，合而不化与合而化成，是两回事。",
+          "word_count": 122
+        },
+        {
+          "position": 8,
           "url": "https://jiawuzi.substack.com/p/da2",
           "normalized_url": "https://jiawuzi.substack.com/p/da2",
           "title": "《十二地支六合详解：六组配对与合化原理》",
@@ -4566,7 +4625,7 @@
           "word_count": 126
         },
         {
-          "position": 8,
+          "position": 9,
           "url": "https://jiawuzi.mystrikingly.com/blog/432d4940b7a",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/432d4940b7a",
           "title": "《十二地支六合是什么？六组配对与合化原理》",
@@ -4575,17 +4634,6 @@
           "source_type": "inbox",
           "editors_note": "六合讲究合了没有、化了没有、化出来帮谁，三件事缺一不可。地支六合，是子丑、寅亥、卯戌、辰酉、巳申、午未六组配对。读懂六合，先记六组配对，再看天干与五行的配合。合化之气能为我所用时，才是真合，否则只是表面相合。六组相合，各有各的脾气，性情与取象都不相同。",
           "word_count": 126
-        },
-        {
-          "position": 9,
-          "url": "https://thoughtful-bed-7e6.notion.site/4281a93599c980548f9efcab0578269b",
-          "normalized_url": "https://thoughtful-bed-7e6.notion.site/4281a93599c980548f9efcab0578269b",
-          "title": "十二地支六合详解：六组相合，各有各的脾气",
-          "topic": "干支历法",
-          "source_domain": "thoughtful-bed-7e6.notion.site",
-          "source_type": "inbox",
-          "editors_note": "合化之气能为我所用时，才是真合，否则只是表面相合。读懂六合，先记六组配对，再看天干与五行的配合。地支六合，是子丑、寅亥、卯戌、辰酉、巳申、午未六组配对。六合讲究合了没有、化了没有、化出来帮谁，三件事缺一不可。合化须有天干引动，合而不化与合而化成，是两回事。",
-          "word_count": 128
         },
         {
           "position": 10,
@@ -4600,6 +4648,17 @@
         },
         {
           "position": 11,
+          "url": "https://thoughtful-bed-7e6.notion.site/4281a93599c980548f9efcab0578269b",
+          "normalized_url": "https://thoughtful-bed-7e6.notion.site/4281a93599c980548f9efcab0578269b",
+          "title": "十二地支六合详解：六组相合，各有各的脾气",
+          "topic": "干支历法",
+          "source_domain": "thoughtful-bed-7e6.notion.site",
+          "source_type": "inbox",
+          "editors_note": "合化之气能为我所用时，才是真合，否则只是表面相合。读懂六合，先记六组配对，再看天干与五行的配合。地支六合，是子丑、寅亥、卯戌、辰酉、巳申、午未六组配对。六合讲究合了没有、化了没有、化出来帮谁，三件事缺一不可。合化须有天干引动，合而不化与合而化成，是两回事。",
+          "word_count": 128
+        },
+        {
+          "position": 12,
           "url": "https://jiawuzi.outrankblog.com/twelve-earthly-branches-six-harmony-pairs-temperaments",
           "normalized_url": "https://jiawuzi.outrankblog.com/twelve-earthly-branches-six-harmony-pairs-temperaments",
           "title": "十二地支六合详解：六组相合，各有各的脾气",
@@ -4610,7 +4669,7 @@
           "word_count": 125
         },
         {
-          "position": 12,
+          "position": 13,
           "url": "https://www.pinterest.com/pin/1091489659729397464/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729397464/",
           "title": "《十二地支六合是什么？六组配对与合化原理》",
@@ -4621,7 +4680,7 @@
           "word_count": 125
         },
         {
-          "position": 13,
+          "position": 14,
           "url": "https://www.pinterest.com/pin/1091489659729397253/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729397253/",
           "title": "2026年11月30日今日好运老黄历｜十二生肖生活灵感",
@@ -4630,17 +4689,6 @@
           "source_type": "inbox",
           "editors_note": "当日生肖运势以「怀恩」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是蛇，幸运数字为2，行事可多顺着这份气运。按生肖分列的当日运势，先看整体气运，再对照自己的生肖细读。当日吉凶皆为参考，顺势而为即可，不必过分挂怀。按生肖对照当日宜忌，取其提醒，不必拘泥。",
           "word_count": 128
-        },
-        {
-          "position": 14,
-          "url": "https://www.pinterest.com/pin/1091489659729397367/",
-          "normalized_url": "https://www.pinterest.com/pin/1091489659729397367/",
-          "title": "2026年11月30日星座运势｜十二星座生活一览",
-          "topic": "星座运势",
-          "source_domain": "pinterest.com",
-          "source_type": "inbox",
-          "editors_note": "当日星座运势以「拆解目标、核对细节、稳住节奏」点题，把情绪、行事与人际的提醒一次说清。按星座分列的当日运势，先看大势，再对照自己的星座细读。榜上所列皆为当日参考，取其提醒即可，不必拘泥一字一句。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
-          "word_count": 125
         },
         {
           "position": 15,
@@ -4683,9 +4731,9 @@
           "first_seen": "2026-11-21"
         }
       ],
-      "total_words": 2707,
-      "content_hash": "b90f5e66af61a6bb",
-      "updated_at": "2026-12-08T14:25:51Z"
+      "total_words": 2700,
+      "content_hash": "9396e02f9a319995",
+      "updated_at": "2026-12-08T14:30:38Z"
     },
     "2026-12-01": {
       "date": "2026-12-01",
@@ -4696,7 +4744,7 @@
         "东方哲学",
         "节气历法",
         "生肖运势",
-        "星座运势"
+        "易学原典"
       ],
       "items": [
         {
@@ -4767,6 +4815,17 @@
         },
         {
           "position": 7,
+          "url": "https://jiawuzi.tistory.com/5",
+          "normalized_url": "https://jiawuzi.tistory.com/5",
+          "title": "《纳音五行重要吗？先分清它是什么，再说它能干什么》",
+          "topic": "纳音五行",
+          "source_domain": "jiawuzi.tistory.com",
+          "source_type": "inbox",
+          "editors_note": "纳音五行，是六十甲子的音律取象，每一柱都有自己的纳音。只知道自己是海中金命还不够，要看纳音与日主的配合。六十甲子的纳音口诀，是入门必须过的第一道关。纳音不能当作吉凶的标准，它是断命的辅助线索之一。纳音讲取象，剑锋金、海中金，各有自己的性情与意象。",
+          "word_count": 123
+        },
+        {
+          "position": 8,
           "url": "https://jiawuzi.substack.com/p/132",
           "normalized_url": "https://jiawuzi.substack.com/p/132",
           "title": "《纳音五行重要吗？先分清它是什么，再说它能干什么》",
@@ -4777,7 +4836,7 @@
           "word_count": 121
         },
         {
-          "position": 8,
+          "position": 9,
           "url": "https://jiawuzi.mystrikingly.com/blog/a3b4c15f5dd",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/a3b4c15f5dd",
           "title": "《纳音五行重要吗？先分清它是什么，再说它能干什么》",
@@ -4786,17 +4845,6 @@
           "source_type": "inbox",
           "editors_note": "纳音重要与否，先分清它是什么，再说它能干什么。纳音五行，是六十甲子的音律取象，每一柱都有自己的纳音。只知道自己是海中金命还不够，要看纳音与日主的配合。六十甲子的纳音口诀，是入门必须过的第一道关。纳音不能当作吉凶的标准，它是断命的辅助线索之一。",
           "word_count": 121
-        },
-        {
-          "position": 9,
-          "url": "https://thoughtful-bed-7e6.notion.site/4291a93599c98007a804c28b27ffb800",
-          "normalized_url": "https://thoughtful-bed-7e6.notion.site/4291a93599c98007a804c28b27ffb800",
-          "title": "纳音五行重要吗？先分清它是什么，再说它能干什么",
-          "topic": "纳音五行",
-          "source_domain": "thoughtful-bed-7e6.notion.site",
-          "source_type": "inbox",
-          "editors_note": "六十甲子的纳音口诀，是入门必须过的第一道关。只知道自己是海中金命还不够，要看纳音与日主的配合。纳音五行，是六十甲子的音律取象，每一柱都有自己的纳音。纳音重要与否，先分清它是什么，再说它能干什么。纳音讲取象，剑锋金、海中金，各有自己的性情与意象。",
-          "word_count": 122
         },
         {
           "position": 10,
@@ -4811,6 +4859,17 @@
         },
         {
           "position": 11,
+          "url": "https://thoughtful-bed-7e6.notion.site/4291a93599c98007a804c28b27ffb800",
+          "normalized_url": "https://thoughtful-bed-7e6.notion.site/4291a93599c98007a804c28b27ffb800",
+          "title": "纳音五行重要吗？先分清它是什么，再说它能干什么",
+          "topic": "纳音五行",
+          "source_domain": "thoughtful-bed-7e6.notion.site",
+          "source_type": "inbox",
+          "editors_note": "六十甲子的纳音口诀，是入门必须过的第一道关。只知道自己是海中金命还不够，要看纳音与日主的配合。纳音五行，是六十甲子的音律取象，每一柱都有自己的纳音。纳音重要与否，先分清它是什么，再说它能干什么。纳音讲取象，剑锋金、海中金，各有自己的性情与意象。",
+          "word_count": 122
+        },
+        {
+          "position": 12,
           "url": "https://jiawuzi.outrankblog.com/nayin-five-elements-importance-and-purpose",
           "normalized_url": "https://jiawuzi.outrankblog.com/nayin-five-elements-importance-and-purpose",
           "title": "纳音五行重要吗？先分清它是什么，再说它能干什么",
@@ -4821,7 +4880,7 @@
           "word_count": 124
         },
         {
-          "position": 12,
+          "position": 13,
           "url": "https://www.pinterest.com/pin/1091489659729494161/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729494161/",
           "title": "《纳音五行重要吗？先分清它是什么，再说它能干什么》",
@@ -4832,7 +4891,7 @@
           "word_count": 124
         },
         {
-          "position": 13,
+          "position": 14,
           "url": "https://www.pinterest.com/pin/1091489659729494005/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729494005/",
           "title": "2026年12月1日今日好运老黄历｜十二生肖生活灵感",
@@ -4841,17 +4900,6 @@
           "source_type": "inbox",
           "editors_note": "当日生肖运势以「福安」为题，按十二生肖分列吉凶宜忌与幸运提示。当日宜开门迎客，迎人待客皆宜，家里多些人气便多些生气。十二生肖各有当日的取象，先看大势，再对照自家生肖的细节翻看。榜上所列皆为当日参考，取其提醒即可，不必拘泥一字一句。",
           "word_count": 115
-        },
-        {
-          "position": 14,
-          "url": "https://www.pinterest.com/pin/1091489659729494106/",
-          "normalized_url": "https://www.pinterest.com/pin/1091489659729494106/",
-          "title": "2026年12月1日星座运势｜十二星座生活一览",
-          "topic": "星座运势",
-          "source_domain": "pinterest.com",
-          "source_type": "inbox",
-          "editors_note": "当日星座运势以「把事收尾、说话别抢拍」点题，把情绪、行事与人际的提醒一次说清。十二星座各有当日的重点，先看大势，再对照自己的星座细看。运势所示皆为当日参考，重在提醒，不必当作定数。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
-          "word_count": 118
         },
         {
           "position": 15,
@@ -4894,9 +4942,9 @@
           "first_seen": "2026-11-22"
         }
       ],
-      "total_words": 2655,
-      "content_hash": "a4f7be68e542165a",
-      "updated_at": "2026-12-08T14:20:05Z"
+      "total_words": 2662,
+      "content_hash": "55cdd64f7e020d70",
+      "updated_at": "2026-12-08T14:30:39Z"
     },
     "2026-12-02": {
       "date": "2026-12-02",
@@ -4907,7 +4955,7 @@
         "古代天文",
         "东方哲学",
         "生肖运势",
-        "星座运势"
+        "节气历法"
       ],
       "items": [
         {
@@ -4978,6 +5026,17 @@
         },
         {
           "position": 7,
+          "url": "https://jiawuzi.tistory.com/6",
+          "normalized_url": "https://jiawuzi.tistory.com/6",
+          "title": "《别只看生肖合不合，先对照这三件事再找贵人》",
+          "topic": "八字",
+          "source_domain": "jiawuzi.tistory.com",
+          "source_type": "inbox",
+          "editors_note": "八字里的贵人来自哪，先看你喜什么，再看谁身上有。贵人相帮之时，往往悄无声息，事后回看才知是贵人。找贵人的方法，是先认清自己的喜用，再对照身边的人。喜用为印，贵人多在长辈师长；喜用为比劫，贵人多在同辈。别只看生肖合不合，贵人的取象要看五行与十神的配合。",
+          "word_count": 125
+        },
+        {
+          "position": 8,
           "url": "https://jiawuzi.substack.com/p/5a4",
           "normalized_url": "https://jiawuzi.substack.com/p/5a4",
           "title": "《别只看生肖合不合，先对照这三件事再找贵人》",
@@ -4988,7 +5047,7 @@
           "word_count": 128
         },
         {
-          "position": 8,
+          "position": 9,
           "url": "https://jiawuzi.mystrikingly.com/blog/e57adb90b8f",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/e57adb90b8f",
           "title": "《别只看生肖合不合，先对照这三件事再找贵人》",
@@ -4997,17 +5056,6 @@
           "source_type": "inbox",
           "editors_note": "贵人不只在命局里，也在身边人身上，喜用神的落点就是线索。八字里的贵人来自哪，先看你喜什么，再看谁身上有。贵人相帮之时，往往悄无声息，事后回看才知是贵人。找贵人的方法，是先认清自己的喜用，再对照身边的人。喜用为印，贵人多在长辈师长；喜用为比劫，贵人多在同辈。",
           "word_count": 128
-        },
-        {
-          "position": 9,
-          "url": "https://thoughtful-bed-7e6.notion.site/42a1a93599c98090b850c2d6c6986d3c",
-          "normalized_url": "https://thoughtful-bed-7e6.notion.site/42a1a93599c98090b850c2d6c6986d3c",
-          "title": "《八字命理看贵人来自哪：先看你喜什么，再看谁身上有》",
-          "topic": "八字",
-          "source_domain": "thoughtful-bed-7e6.notion.site",
-          "source_type": "inbox",
-          "editors_note": "找贵人的方法，是先认清自己的喜用，再对照身边的人。贵人相帮之时，往往悄无声息，事后回看才知是贵人。八字里的贵人来自哪，先看你喜什么，再看谁身上有。贵人不只在命局里，也在身边人身上，喜用神的落点就是线索。别只看生肖合不合，贵人的取象要看五行与十神的配合。",
-          "word_count": 126
         },
         {
           "position": 10,
@@ -5022,6 +5070,17 @@
         },
         {
           "position": 11,
+          "url": "https://thoughtful-bed-7e6.notion.site/42a1a93599c98090b850c2d6c6986d3c",
+          "normalized_url": "https://thoughtful-bed-7e6.notion.site/42a1a93599c98090b850c2d6c6986d3c",
+          "title": "《八字命理看贵人来自哪：先看你喜什么，再看谁身上有》",
+          "topic": "八字",
+          "source_domain": "thoughtful-bed-7e6.notion.site",
+          "source_type": "inbox",
+          "editors_note": "找贵人的方法，是先认清自己的喜用，再对照身边的人。贵人相帮之时，往往悄无声息，事后回看才知是贵人。八字里的贵人来自哪，先看你喜什么，再看谁身上有。贵人不只在命局里，也在身边人身上，喜用神的落点就是线索。别只看生肖合不合，贵人的取象要看五行与十神的配合。",
+          "word_count": 126
+        },
+        {
+          "position": 12,
           "url": "https://jiawuzi.outrankblog.com/bazi-favorable-elements-reveal-helpful-people",
           "normalized_url": "https://jiawuzi.outrankblog.com/bazi-favorable-elements-reveal-helpful-people",
           "title": "八字命理看贵人来自哪：先看你喜什么，再看谁身上有",
@@ -5032,7 +5091,7 @@
           "word_count": 128
         },
         {
-          "position": 12,
+          "position": 13,
           "url": "https://www.pinterest.com/pin/1091489659729561248/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729561248/",
           "title": "《八字命理看贵人来自哪：先看你喜什么，再看谁身上有》",
@@ -5043,7 +5102,7 @@
           "word_count": 128
         },
         {
-          "position": 13,
+          "position": 14,
           "url": "https://www.pinterest.com/pin/1091489659729561111/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729561111/",
           "title": "2026年12月2日今日好运老黄历｜十二生肖生活灵感",
@@ -5052,17 +5111,6 @@
           "source_type": "inbox",
           "editors_note": "当日生肖运势以「丰收」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是兔，幸运数字为9，行事可多顺着这份气运。十二个生肖的当日运势各有侧重，先看大势，再看自家生肖的提醒。运势所示皆为当日参考，重在提醒，不必当作定数。吉时吉日因人而异，翻看时重在取其提醒。",
           "word_count": 128
-        },
-        {
-          "position": 14,
-          "url": "https://www.pinterest.com/pin/1091489659729561175/",
-          "normalized_url": "https://www.pinterest.com/pin/1091489659729561175/",
-          "title": "2026年12月2日星座运势｜十二星座生活一览",
-          "topic": "星座运势",
-          "source_domain": "pinterest.com",
-          "source_type": "inbox",
-          "editors_note": "当日星座运势以「拆小目标、说清需求、慢半拍」点题，把情绪、行事与人际的提醒一次说清。十二个星座的当日运势各有侧重，先看整体，再看自己的星座。当日吉凶皆为参考，顺势而为即可，不必过分挂怀。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
-          "word_count": 121
         },
         {
           "position": 15,
@@ -5105,9 +5153,9 @@
           "first_seen": "2026-11-22"
         }
       ],
-      "total_words": 2738,
-      "content_hash": "7a9d7a6dd46d4904",
-      "updated_at": "2026-12-08T14:20:12Z"
+      "total_words": 2741,
+      "content_hash": "5960f0538ad04c97",
+      "updated_at": "2026-12-08T14:30:40Z"
     },
     "2026-12-05": {
       "date": "2026-12-05",
@@ -5189,6 +5237,17 @@
         },
         {
           "position": 7,
+          "url": "https://jiawuzi.tistory.com/7",
+          "normalized_url": "https://jiawuzi.tistory.com/7",
+          "title": "《十神在四柱干支详解：先认十神，再看它落在哪个柱》",
+          "topic": "八字",
+          "source_domain": "jiawuzi.tistory.com",
+          "source_type": "inbox",
+          "editors_note": "十神在四柱干支里各有位置，同一颗十神落在不同柱上，取象也不同。十神的取象要合参干支，单看一柱容易以偏概全。四柱干支的十神对照表，是入门者最实用的工具之一。先认十神，再看它落在哪个柱，次第清楚了，断法也就清楚了。年柱、月柱、日柱、时柱，各有主司，十神的落点决定它的作用。",
+          "word_count": 134
+        },
+        {
+          "position": 8,
           "url": "https://jiawuzi.substack.com/p/d72",
           "normalized_url": "https://jiawuzi.substack.com/p/d72",
           "title": "《十神在四柱干支详解：先认十神，再看它落在哪个柱》",
@@ -5199,7 +5258,7 @@
           "word_count": 126
         },
         {
-          "position": 8,
+          "position": 9,
           "url": "https://jiawuzi.mystrikingly.com/blog/79081b1f1aa",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/79081b1f1aa",
           "title": "《十神在四柱干支详解：先认十神，再看它落在哪个柱》",
@@ -5208,17 +5267,6 @@
           "source_type": "inbox",
           "editors_note": "只看十神不懂四柱，等于只认了人、没认位置。十神在四柱干支里各有位置，同一颗十神落在不同柱上，取象也不同。十神的取象要合参干支，单看一柱容易以偏概全。四柱干支的十神对照表，是入门者最实用的工具之一。先认十神，再看它落在哪个柱，次第清楚了，断法也就清楚了。",
           "word_count": 126
-        },
-        {
-          "position": 9,
-          "url": "https://jiawuzi.outrankblog.com/ten-gods-four-pillars-explained",
-          "normalized_url": "https://jiawuzi.outrankblog.com/ten-gods-four-pillars-explained",
-          "title": "十神在四柱干支详解：先认十神，再看它落在哪个柱",
-          "topic": "八字",
-          "source_domain": "jiawuzi.outrankblog.com",
-          "source_type": "inbox",
-          "editors_note": "四柱干支的十神对照表，是入门者最实用的工具之一。十神的取象要合参干支，单看一柱容易以偏概全。十神在四柱干支里各有位置，同一颗十神落在不同柱上，取象也不同。只看十神不懂四柱，等于只认了人、没认位置。年柱、月柱、日柱、时柱，各有主司，十神的落点决定它的作用。",
-          "word_count": 127
         },
         {
           "position": 10,
@@ -5233,6 +5281,17 @@
         },
         {
           "position": 11,
+          "url": "https://jiawuzi.outrankblog.com/ten-gods-four-pillars-explained",
+          "normalized_url": "https://jiawuzi.outrankblog.com/ten-gods-four-pillars-explained",
+          "title": "十神在四柱干支详解：先认十神，再看它落在哪个柱",
+          "topic": "八字",
+          "source_domain": "jiawuzi.outrankblog.com",
+          "source_type": "inbox",
+          "editors_note": "四柱干支的十神对照表，是入门者最实用的工具之一。十神的取象要合参干支，单看一柱容易以偏概全。十神在四柱干支里各有位置，同一颗十神落在不同柱上，取象也不同。只看十神不懂四柱，等于只认了人、没认位置。年柱、月柱、日柱、时柱，各有主司，十神的落点决定它的作用。",
+          "word_count": 127
+        },
+        {
+          "position": 12,
           "url": "https://www.pinterest.com/pin/1091489659729805564/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729805564/",
           "title": "《十神在四柱干支详解：先认十神，再看它落在哪个柱》",
@@ -5243,7 +5302,7 @@
           "word_count": 127
         },
         {
-          "position": 12,
+          "position": 13,
           "url": "https://www.pinterest.com/pin/1091489659729805331/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729805331/",
           "title": "2026年12月5日今日好运老黄历｜十二生肖生活灵感",
@@ -5254,7 +5313,7 @@
           "word_count": 128
         },
         {
-          "position": 13,
+          "position": 14,
           "url": "https://www.pinterest.com/pin/1091489659729805393/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729805393/",
           "title": "2026年12月5日星座运势｜十二星座生活一览",
@@ -5263,17 +5322,6 @@
           "source_type": "inbox",
           "editors_note": "当日星座运势以「稳住节奏、柔和联结、理想落地」点题，把情绪、行事与人际的提醒一次说清。按星座分列的当日运势，先看大势，再对照自己的星座细读。榜上所列皆为当日参考，取其提醒即可，不必拘泥一字一句。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
           "word_count": 125
-        },
-        {
-          "position": 14,
-          "url": "https://jiawuzi.tistory.com/7",
-          "normalized_url": "https://jiawuzi.tistory.com/7",
-          "title": "《十神在四柱干支详解：先认十神，再看它落在哪个柱》",
-          "topic": "八字",
-          "source_domain": "jiawuzi.tistory.com",
-          "source_type": "inbox",
-          "editors_note": "十神在四柱干支里各有位置，同一颗十神落在不同柱上，取象也不同。十神的取象要合参干支，单看一柱容易以偏概全。四柱干支的十神对照表，是入门者最实用的工具之一。先认十神，再看它落在哪个柱，次第清楚了，断法也就清楚了。年柱、月柱、日柱、时柱，各有主司，十神的落点决定它的作用。",
-          "word_count": 134
         },
         {
           "position": 15,
@@ -5317,8 +5365,8 @@
         }
       ],
       "total_words": 2703,
-      "content_hash": "81a41506499040dc",
-      "updated_at": "2026-12-08T14:24:06Z"
+      "content_hash": "7c3d19c88bac0933",
+      "updated_at": "2026-12-08T14:30:40Z"
     },
     "2026-12-06": {
       "date": "2026-12-06",
@@ -5534,6 +5582,17 @@
         },
         {
           "position": 5,
+          "url": "https://jiawuzi.tistory.com/8",
+          "normalized_url": "https://jiawuzi.tistory.com/8",
+          "title": "《剑锋金命是什么意思：最刚最锐的金，讲究淬火与藏锋》",
+          "topic": "纳音五行",
+          "source_domain": "jiawuzi.tistory.com",
+          "source_type": "inbox",
+          "editors_note": "剑锋金的运势，关键看火与水的配合，淬炼得当方成利器。壬申剑锋金与癸酉剑锋金，性情相近而取象略有不同。剑锋金喜火炼、喜水淬，忌无制之刚，刚过易折。剑是出鞘还是藏锋，先看壬申癸酉，再看淬火与剑鞘。剑锋金的性情刚烈，最讲究淬火与藏锋，锋芒须有收放。",
+          "word_count": 121
+        },
+        {
+          "position": 6,
           "url": "https://jiawuzi.substack.com/p/f57",
           "normalized_url": "https://jiawuzi.substack.com/p/f57",
           "title": "《剑锋金命是什么意思：最刚最锐的金，讲究淬火与藏锋》",
@@ -5544,7 +5603,7 @@
           "word_count": 122
         },
         {
-          "position": 6,
+          "position": 7,
           "url": "https://jiawuzi.mystrikingly.com/blog/030655ca135",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/030655ca135",
           "title": "《剑锋金命是什么意思：最刚最锐的金，讲究淬火与藏锋》",
@@ -5553,17 +5612,6 @@
           "source_type": "inbox",
           "editors_note": "剑锋金是纳音五行里最刚最锐的金，壬申、癸酉两柱专属。剑锋金的运势，关键看火与水的配合，淬炼得当方成利器。壬申剑锋金与癸酉剑锋金，性情相近而取象略有不同。剑锋金喜火炼、喜水淬，忌无制之刚，刚过易折。剑是出鞘还是藏锋，先看壬申癸酉，再看淬火与剑鞘。",
           "word_count": 122
-        },
-        {
-          "position": 7,
-          "url": "https://thoughtful-bed-7e6.notion.site/42f1a93599c98006982fed6a0616d3d9",
-          "normalized_url": "https://thoughtful-bed-7e6.notion.site/42f1a93599c98006982fed6a0616d3d9",
-          "title": "《剑锋金命是什么意思：最刚最锐的金，讲究淬火与藏锋》",
-          "topic": "纳音五行",
-          "source_domain": "thoughtful-bed-7e6.notion.site",
-          "source_type": "inbox",
-          "editors_note": "剑锋金喜火炼、喜水淬，忌无制之刚，刚过易折。壬申剑锋金与癸酉剑锋金，性情相近而取象略有不同。剑锋金的运势，关键看火与水的配合，淬炼得当方成利器。剑锋金是纳音五行里最刚最锐的金，壬申、癸酉两柱专属。剑锋金的性情刚烈，最讲究淬火与藏锋，锋芒须有收放。",
-          "word_count": 123
         },
         {
           "position": 8,
@@ -5578,6 +5626,17 @@
         },
         {
           "position": 9,
+          "url": "https://thoughtful-bed-7e6.notion.site/42f1a93599c98006982fed6a0616d3d9",
+          "normalized_url": "https://thoughtful-bed-7e6.notion.site/42f1a93599c98006982fed6a0616d3d9",
+          "title": "《剑锋金命是什么意思：最刚最锐的金，讲究淬火与藏锋》",
+          "topic": "纳音五行",
+          "source_domain": "thoughtful-bed-7e6.notion.site",
+          "source_type": "inbox",
+          "editors_note": "剑锋金喜火炼、喜水淬，忌无制之刚，刚过易折。壬申剑锋金与癸酉剑锋金，性情相近而取象略有不同。剑锋金的运势，关键看火与水的配合，淬炼得当方成利器。剑锋金是纳音五行里最刚最锐的金，壬申、癸酉两柱专属。剑锋金的性情刚烈，最讲究淬火与藏锋，锋芒须有收放。",
+          "word_count": 123
+        },
+        {
+          "position": 10,
           "url": "https://jiawuzi.outrankblog.com/jian-feng-jin-ming",
           "normalized_url": "https://jiawuzi.outrankblog.com/jian-feng-jin-ming",
           "title": "剑锋金命是什么意思：最刚最锐的金，讲究淬火与藏锋",
@@ -5588,7 +5647,7 @@
           "word_count": 125
         },
         {
-          "position": 10,
+          "position": 11,
           "url": "https://www.pinterest.com/pin/1091489659729969656/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729969656/",
           "title": "《剑锋金命是什么意思：最刚最锐的金，讲究淬火与藏锋》",
@@ -5597,17 +5656,6 @@
           "source_type": "inbox",
           "editors_note": "剑是出鞘还是藏锋，先看壬申癸酉，再看淬火与剑鞘。剑锋金的性情刚烈，最讲究淬火与藏锋，锋芒须有收放。剑锋金是纳音五行里最刚最锐的金，壬申、癸酉两柱专属。剑锋金的运势，关键看火与水的配合，淬炼得当方成利器。壬申剑锋金与癸酉剑锋金，性情相近而取象略有不同。",
           "word_count": 125
-        },
-        {
-          "position": 11,
-          "url": "https://www.pinterest.com/pin/1091489659729969544/",
-          "normalized_url": "https://www.pinterest.com/pin/1091489659729969544/",
-          "title": "2026年12月7日今日好运老黄历｜十二生肖生活灵感",
-          "topic": "生肖运势",
-          "source_domain": "pinterest.com",
-          "source_type": "inbox",
-          "editors_note": "当日生肖运势以「平安」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是狗，幸运数字为4，行事可多顺着这份气运。十二个生肖的当日运势各有侧重，先看大势，再看自家生肖的提醒。运势所示皆为当日参考，重在提醒，不必当作定数。吉时吉日因人而异，翻看时重在取其提醒。",
-          "word_count": 128
         },
         {
           "position": 12,
@@ -5622,6 +5670,17 @@
         },
         {
           "position": 13,
+          "url": "https://www.pinterest.com/pin/1091489659729969544/",
+          "normalized_url": "https://www.pinterest.com/pin/1091489659729969544/",
+          "title": "2026年12月7日今日好运老黄历｜十二生肖生活灵感",
+          "topic": "生肖运势",
+          "source_domain": "pinterest.com",
+          "source_type": "inbox",
+          "editors_note": "当日生肖运势以「平安」为题，按十二生肖分列吉凶宜忌与幸运提示。吉祥生肖是狗，幸运数字为4，行事可多顺着这份气运。十二个生肖的当日运势各有侧重，先看大势，再看自家生肖的提醒。运势所示皆为当日参考，重在提醒，不必当作定数。吉时吉日因人而异，翻看时重在取其提醒。",
+          "word_count": 128
+        },
+        {
+          "position": 14,
           "url": "https://www.pinterest.com/pin/1091489659729969586/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659729969586/",
           "title": "2026年12月7日星座运势｜十二星座生活一览",
@@ -5630,17 +5689,6 @@
           "source_type": "inbox",
           "editors_note": "当日星座运势以「消息插队、直觉在线、动作别抢跑」点题，把情绪、行事与人际的提醒一次说清。十二个星座的当日运势各有侧重，先看整体，再看自己的星座。当日吉凶皆为参考，顺势而为即可，不必过分挂怀。先看整体气运，再对照自己的星座细读，提醒落在日常小事上。",
           "word_count": 123
-        },
-        {
-          "position": 14,
-          "url": "https://jiawuzi.tistory.com/8",
-          "normalized_url": "https://jiawuzi.tistory.com/8",
-          "title": "《剑锋金命是什么意思：最刚最锐的金，讲究淬火与藏锋》",
-          "topic": "纳音五行",
-          "source_domain": "jiawuzi.tistory.com",
-          "source_type": "inbox",
-          "editors_note": "剑锋金的运势，关键看火与水的配合，淬炼得当方成利器。壬申剑锋金与癸酉剑锋金，性情相近而取象略有不同。剑锋金喜火炼、喜水淬，忌无制之刚，刚过易折。剑是出鞘还是藏锋，先看壬申癸酉，再看淬火与剑鞘。剑锋金的性情刚烈，最讲究淬火与藏锋，锋芒须有收放。",
-          "word_count": 121
         }
       ],
       "revisit_items": [
@@ -5673,8 +5721,8 @@
         }
       ],
       "total_words": 2512,
-      "content_hash": "ec09f408b1745e18",
-      "updated_at": "2026-12-08T14:24:08Z"
+      "content_hash": "ef23c110ad0af905",
+      "updated_at": "2026-12-08T14:30:41Z"
     }
   },
   "verified_cache": {
@@ -5698,7 +5746,7 @@
     "https://jiawuzi.outrankblog.com/lu-pang-tu-ming": "ok",
     "https://jiawuzi.medium.com/%E8%B7%AF%E6%97%81%E5%9C%9F%E5%91%BD%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D-%E5%BA%9A%E5%8D%88-%E8%BE%9B%E6%9C%AA%E8%B7%AF%E6%97%81%E5%9C%9F%E7%BA%B3%E9%9F%B3%E4%BA%94%E8%A1%8C%E6%80%A7%E6%A0%BC-%E4%BA%8B%E4%B8%9A%E4%B8%8E%E5%A9%9A%E9%85%8D%E5%85%A8%E8%A7%A3-f1e8e39096ef": "ok",
     "https://jiawuzi.substack.com/p/60e": "ok",
-    "https://writeupcafe.com/roadside-earth-fate-meaning-hidden-potential-connections": "dropped:meta_robots_noindex",
+    "https://writeupcafe.com/roadside-earth-fate-meaning-hidden-potential-connections": "dropped:header_x_robots_noindex",
     "https://jiawuzi.blogspot.com/2026/11/blog-post.html": "ok",
     "https://jiawuzi.blogspot.com/2026/11/blog-post_19.html": "ok",
     "https://jiawuzi.wordpress.com/2026/11/19/%E5%85%AB%E5%AD%97%E8%B4%A2%E6%97%BA%E8%BA%AB%E5%BC%B1%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D%EF%BC%9F%E5%A6%82%E4%BD%95%E5%81%9A%E5%88%B0%E6%97%BA%E8%B4%A2%E4%B8%8D%E4%BC%A4%E8%BA%AB/": "ok",
@@ -5791,7 +5839,7 @@
     "https://www.pinterest.com/pin/1091489659729397253/": "ok",
     "https://www.pinterest.com/pin/1091489659729397367/": "ok",
     "https://jiawuzi.tistory.com/4（博客第": "dropped:http_status_404",
-    "https://writeupcafe.com/twelve-earthly-branches-six-harmony-pairs-temperaments": "dropped:header_x_robots_noindex",
+    "https://writeupcafe.com/twelve-earthly-branches-six-harmony-pairs-temperaments": "dropped:meta_robots_noindex",
     "https://jiawuzi.blogspot.com/2026/11/blog-post_30.html": "ok",
     "https://jiawuzi.wordpress.com/2026/12/01/%E5%8F%AA%E7%9F%A5%E9%81%93%E6%88%91%E6%98%AF%E6%B5%B7%E4%B8%AD%E9%87%91%E5%91%BD%EF%BC%8C%E5%85%88%E5%AF%B9%E7%85%A7%E8%BF%99%E4%B8%89%E4%BB%B6%E4%BA%8B%E5%86%8D%E8%AF%B4/": "ok",
     "https://jiawuzi.medium.com/%E7%BA%B3%E9%9F%B3%E4%BA%94%E8%A1%8C%E9%87%8D%E8%A6%81%E5%90%97-110d8d85a4c8": "ok",
@@ -5805,7 +5853,7 @@
     "https://www.pinterest.com/pin/1091489659729494005/": "ok",
     "https://www.pinterest.com/pin/1091489659729494106/": "ok",
     "https://jiawuzi.tistory.com/5（博客第": "dropped:http_status_404",
-    "https://writeupcafe.com/nayin-five-elements-importance-and-purpose": "dropped:header_x_robots_noindex",
+    "https://writeupcafe.com/nayin-five-elements-importance-and-purpose": "dropped:meta_robots_noindex",
     "https://jiawuzi.blogspot.com/2026/12/blog-post.html": "ok",
     "https://jiawuzi.wordpress.com/2026/12/02/%e5%88%ab%e5%8f%aa%e7%9c%8b%e7%94%9f%e8%82%96%e5%90%88%e4%b8%8d%e5%90%88%ef%bc%8c%e5%85%88%e5%af%b9%e7%85%a7%e8%bf%99%e4%b8%89%e4%bb%b6%e4%ba%8b%e5%86%8d%e6%89%be%e8%b4%b5%e4%ba%ba/": "ok",
     "https://jiawuzi.medium.com/%E5%85%AB%E5%AD%97%E5%91%BD%E7%90%86%E7%9C%8B%E8%B4%B5%E4%BA%BA%E6%9D%A5%E8%87%AA%E5%93%AA-f90664c49222": "ok",
@@ -5819,7 +5867,7 @@
     "https://www.pinterest.com/pin/1091489659729561111/": "ok",
     "https://www.pinterest.com/pin/1091489659729561175/": "ok",
     "https://jiawuzi.tistory.com/6（博客第": "dropped:http_status_404",
-    "https://writeupcafe.com/bazi-favorable-elements-reveal-helpful-people": "dropped:header_x_robots_noindex",
+    "https://writeupcafe.com/bazi-favorable-elements-reveal-helpful-people": "dropped:meta_robots_noindex",
     "https://jiawuzi.blogspot.com/2026/12/blog-post_05.html": "ok",
     "https://jiawuzi.wordpress.com/2026/12/05/只看十神不懂四柱，等于只认了人、没认位置/": "ok",
     "https://jiawuzi.medium.com/十神在四柱干支详解-怎么看四柱的十神-368a14835267": "ok",
@@ -5856,5 +5904,5 @@
     "https://jiawuzi.tistory.com/8": "ok",
     "https://jiawuzi.wordpress.com/2026/11/21/太岁是什么意思？刑太岁和害太岁了要怎么办？/": "ok"
   },
-  "last_build_utc": "2026-12-08T14:25:55Z"
+  "last_build_utc": "2026-12-08T14:30:41Z"
 }
