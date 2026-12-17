@@ -4029,6 +4029,54 @@
       "impressions": 1,
       "revisit_count": 0,
       "last_revisit": null
+    },
+    "https://jiawuzi.tistory.com/14": {
+      "url": "https://jiawuzi.tistory.com/14",
+      "title": "出名有名气的八字格局：食神制杀、桃花旺、官印相生，六组格局拆解",
+      "topic": "八字命理",
+      "source_domain": "jiawuzi.tistory.com",
+      "editors_note": "有些人很努力就是红不起来，有些人好像没费劲名字就传开了。此文拆解出名有名气的六组八字格局：食神制杀、伤官、文昌靠才华，桃花旺靠人缘，官印相生靠地位，水通天河靠灵秀。格局给的是路不是保证，路走对了名气是副产品。",
+      "source_type": "inbox",
+      "first_seen": "2026-12-14",
+      "featured_dates": [
+        "2026-12-14"
+      ],
+      "revisit_dates": [],
+      "impressions": 1,
+      "revisit_count": 0,
+      "last_revisit": null
+    },
+    "https://jiawuzi.tistory.com/15": {
+      "url": "https://jiawuzi.tistory.com/15",
+      "title": "八字断职业：十种格局，各适合吃哪碗饭",
+      "topic": "八字命理",
+      "source_domain": "jiawuzi.tistory.com",
+      "editors_note": "打工、创业、考公，收入和活法完全不一样。此文讲八字断职业的十种格局：食伤泄秀靠才华，杀印相生靠权责，食伤生财靠市场。看的不是命中注定干哪一行，而是格局组合适合把力气花在哪儿，格局对上了力气才不白花。",
+      "source_type": "inbox",
+      "first_seen": "2026-12-16",
+      "featured_dates": [
+        "2026-12-16"
+      ],
+      "revisit_dates": [],
+      "impressions": 1,
+      "revisit_count": 0,
+      "last_revisit": null
+    },
+    "https://jiawuzi.tistory.com/16": {
+      "url": "https://jiawuzi.tistory.com/16",
+      "title": "正财运什么意思？上班挣的钱和意外之财，八字里怎么分",
+      "topic": "八字命理",
+      "source_domain": "jiawuzi.tistory.com",
+      "editors_note": "同样进财，有人靠工资经营一分一分攒，有人靠机会运气一把一把来。此文讲清正财与偏财的区别和走正财运的三种象，提醒财宜藏不宜露、女命先看身能不能担财。偏财锦上添花，真正托底的往往还是正财这条线。",
+      "source_type": "inbox",
+      "first_seen": "2026-12-17",
+      "featured_dates": [
+        "2026-12-17"
+      ],
+      "revisit_dates": [],
+      "impressions": 1,
+      "revisit_count": 0,
+      "last_revisit": null
     }
   },
   "issues": {
@@ -7941,13 +7989,13 @@
     "2026-12-14": {
       "date": "2026-12-14",
       "lead_title": "观象日读 · 2026-12-14",
-      "intro": "本期为《观象日读》2026-12-14 精选书单，共编录 14 篇围绕「八字格局、古代天文、东方哲学、老黄历」等主题的深度阅读篇目与权威文献。每篇均附独立编者按，方便读者按图索骥，在纷繁资讯之外保留一方沉静研读的案头天地。",
+      "intro": "本期为《观象日读》2026-12-14 精选书单，共编录 15 篇围绕「八字格局、古代天文、东方哲学、八字命理」等主题的深度阅读篇目与权威文献。每篇均附独立编者按，方便读者按图索骥，在纷繁资讯之外保留一方沉静研读的案头天地。",
       "topics": [
         "八字格局",
         "古代天文",
         "东方哲学",
-        "老黄历",
-        "节气历法"
+        "八字命理",
+        "老黄历"
       ],
       "items": [
         {
@@ -7985,17 +8033,6 @@
         },
         {
           "position": 4,
-          "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%A4%A9%E6%96%87%E5%AD%A6",
-          "normalized_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%A4%A9%E6%96%87%E5%AD%A6",
-          "title": "中国古代天文学史：观象授时、浑天仪与历法革新",
-          "topic": "古代天文",
-          "source_domain": "zh.wikipedia.org",
-          "source_type": "authority",
-          "editors_note": "从上古立表测影到汉代浑天说、唐代一行测子午线再到元代郭守敬《授时历》，中国古代天文学始终与国家历法与农时节律紧密相连。这篇综述脉络分明地呈现了传统宇宙观背后的实测精神与数理成就，令人叹服古人的耐心观察。",
-          "word_count": 101
-        },
-        {
-          "position": 5,
           "url": "https://jiawuzi.mystrikingly.com/blog/a8c6843836b",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/a8c6843836b",
           "title": "出名有名气的八字格局：食神制杀、桃花旺、官印相生，六组格局拆解",
@@ -8004,6 +8041,17 @@
           "source_type": "inbox",
           "editors_note": "名气在八字里不是一颗星而是一条路。才华路有食神制杀、伤官、文昌，人缘路有桃花旺，地位路有官印相生，最后还有纳音格局水通天河。看自己命里有没有不用六组全占，占住一组配上大运流年把配置推出来就有落点。路走对了名气是副产品，路走反了格局再好也只是摆设。",
           "word_count": 123
+        },
+        {
+          "position": 5,
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%A4%A9%E6%96%87%E5%AD%A6",
+          "normalized_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8F%A4%E4%BB%A3%E5%A4%A9%E6%96%87%E5%AD%A6",
+          "title": "中国古代天文学史：观象授时、浑天仪与历法革新",
+          "topic": "古代天文",
+          "source_domain": "zh.wikipedia.org",
+          "source_type": "authority",
+          "editors_note": "从上古立表测影到汉代浑天说、唐代一行测子午线再到元代郭守敬《授时历》，中国古代天文学始终与国家历法与农时节律紧密相连。这篇综述脉络分明地呈现了传统宇宙观背后的实测精神与数理成就，令人叹服古人的耐心观察。",
+          "word_count": 101
         },
         {
           "position": 6,
@@ -8029,17 +8077,6 @@
         },
         {
           "position": 8,
-          "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90",
-          "normalized_url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90",
-          "title": "维基文库：《庄子》内篇、外篇与杂篇原典全文",
-          "topic": "东方哲学",
-          "source_domain": "zh.wikisource.org",
-          "source_type": "authority",
-          "editors_note": "《庄子》以汪洋恣肆的寓言书写天地精神与齐物胸怀，在审视变化与安顿身心方面与《易》道遥相呼应。在忙碌日常的间隙重温《逍遥游》《齐物论》《养生主》等名篇，常能以更松弛豁达的目光看待顺逆起伏。这篇围绕「东方哲学」展开的选文结构紧凑、言之有物，避免了浮泛议论，把抽象义理落回到可感知的时令观察与生活。",
-          "word_count": 146
-        },
-        {
-          "position": 9,
           "url": "https://thoughtful-bed-7e6.notion.site/4361a93599c9804ebc87f9437ba80365",
           "normalized_url": "https://thoughtful-bed-7e6.notion.site/4361a93599c9804ebc87f9437ba80365",
           "title": "出名有名气的八字格局：食神制杀、桃花旺、官印相生，六组格局拆解",
@@ -8050,7 +8087,7 @@
           "word_count": 131
         },
         {
-          "position": 10,
+          "position": 9,
           "url": "https://jiawuzi.outrankblog.com/chu-ming-you-ming-qi-de-ba-zi-ge-ju",
           "normalized_url": "https://jiawuzi.outrankblog.com/chu-ming-you-ming-qi-de-ba-zi-ge-ju",
           "title": "出名有名气的八字格局：食神制杀、桃花旺、官印相生，六组格局拆解",
@@ -8061,7 +8098,29 @@
           "word_count": 130
         },
         {
+          "position": 10,
+          "url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90",
+          "normalized_url": "https://zh.wikisource.org/wiki/%E8%8E%8A%E5%AD%90",
+          "title": "维基文库：《庄子》内篇、外篇与杂篇原典全文",
+          "topic": "东方哲学",
+          "source_domain": "zh.wikisource.org",
+          "source_type": "authority",
+          "editors_note": "《庄子》以汪洋恣肆的寓言书写天地精神与齐物胸怀，在审视变化与安顿身心方面与《易》道遥相呼应。在忙碌日常的间隙重温《逍遥游》《齐物论》《养生主》等名篇，常能以更松弛豁达的目光看待顺逆起伏。这篇围绕「东方哲学」展开的选文结构紧凑、言之有物，避免了浮泛议论，把抽象义理落回到可感知的时令观察与生活。",
+          "word_count": 146
+        },
+        {
           "position": 11,
+          "url": "https://jiawuzi.tistory.com/14",
+          "normalized_url": "https://jiawuzi.tistory.com/14",
+          "title": "出名有名气的八字格局：食神制杀、桃花旺、官印相生，六组格局拆解",
+          "topic": "八字命理",
+          "source_domain": "jiawuzi.tistory.com",
+          "source_type": "inbox",
+          "editors_note": "有些人很努力就是红不起来，有些人好像没费劲名字就传开了。此文拆解出名有名气的六组八字格局：食神制杀、伤官、文昌靠才华，桃花旺靠人缘，官印相生靠地位，水通天河靠灵秀。格局给的是路不是保证，路走对了名气是副产品。",
+          "word_count": 104
+        },
+        {
+          "position": 12,
           "url": "https://www.pinterest.com/pin/1091489659730524115/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659730524115/",
           "title": "2026年12月14日好运老黄历｜主题平安 · 吉祥生肖兔",
@@ -8070,17 +8129,6 @@
           "source_type": "inbox",
           "editors_note": "2026年12月14日星期一，农历冬月初六，丙午年庚子月壬戌日。今日主题平安，吉祥生肖兔，幸运数字八，幸运色靛蓝色。宜祭祀祈福求嗣开光拆卸，忌嫁娶进人口安葬出行赴任入宅移徙。适合记得来处、愿望与努力同行、珍视家庭期盼、心意清明，留意冲动承诺与仓促赶路。愿你学业有成考试顺利。",
           "word_count": 137
-        },
-        {
-          "position": 12,
-          "url": "https://zh.wikipedia.org/wiki/%E6%9C%94%E6%9C%9B%E6%9C%88",
-          "normalized_url": "https://zh.wikipedia.org/wiki/%E6%9C%94%E6%9C%9B%E6%9C%88",
-          "title": "朔望月与月相周期：农历定朔与天文观测基础",
-          "topic": "节气历法",
-          "source_domain": "zh.wikipedia.org",
-          "source_type": "authority",
-          "editors_note": "月亮由朔至望再回到朔的平均周期约为二十九日十二小时四十四分，这一自然节律奠定了中国传统农历大小月编排与中秋、元宵等佳节的时间坐标。结合现代天文学视角重温月相周期，能让观月赏时多一份踏实的科学底色。",
-          "word_count": 98
         },
         {
           "position": 13,
@@ -8103,6 +8151,17 @@
           "source_type": "inbox",
           "editors_note": "什么样的人容易出名？八字里六组有名气的格局：食神制杀把压力变成权威，伤官有才华有个性，文昌聪慧好学靠口碑，桃花旺人缘好天生有吸引力，官印相生名誉地位一起到，水通天河引凡入圣凭才华得名气。格局给的是路不是保证，传统说法仅供参考，完整拆解见甲午子易学网原文。",
           "word_count": 127
+        },
+        {
+          "position": 15,
+          "url": "https://zh.wikipedia.org/wiki/%E6%9C%94%E6%9C%9B%E6%9C%88",
+          "normalized_url": "https://zh.wikipedia.org/wiki/%E6%9C%94%E6%9C%9B%E6%9C%88",
+          "title": "朔望月与月相周期：农历定朔与天文观测基础",
+          "topic": "节气历法",
+          "source_domain": "zh.wikipedia.org",
+          "source_type": "authority",
+          "editors_note": "月亮由朔至望再回到朔的平均周期约为二十九日十二小时四十四分，这一自然节律奠定了中国传统农历大小月编排与中秋、元宵等佳节的时间坐标。结合现代天文学视角重温月相周期，能让观月赏时多一份踏实的科学底色。",
+          "word_count": 98
         }
       ],
       "revisit_items": [
@@ -8134,20 +8193,20 @@
           "first_seen": "2026-11-27"
         }
       ],
-      "total_words": 2686,
-      "content_hash": "d27d1039a21f623c",
-      "updated_at": "2026-12-14T10:15:04Z"
+      "total_words": 2822,
+      "content_hash": "66e6a7c2211fc680",
+      "updated_at": "2026-12-17T10:11:33Z"
     },
     "2026-12-16": {
       "date": "2026-12-16",
       "lead_title": "观象日读 · 2026-12-16",
-      "intro": "本期为《观象日读》2026-12-16 精选书单，共编录 14 篇围绕「八字职业、易学原典、节气历法、老黄历」等主题的深度阅读篇目与权威文献。每篇均附独立编者按，方便读者按图索骥，在纷繁资讯之外保留一方沉静研读的案头天地。",
+      "intro": "本期为《观象日读》2026-12-16 精选书单，共编录 15 篇围绕「八字职业、易学原典、节气历法、八字命理」等主题的深度阅读篇目与权威文献。每篇均附独立编者按，方便读者按图索骥，在纷繁资讯之外保留一方沉静研读的案头天地。",
       "topics": [
         "八字职业",
         "易学原典",
         "节气历法",
-        "老黄历",
-        "星座运势"
+        "八字命理",
+        "老黄历"
       ],
       "items": [
         {
@@ -8185,17 +8244,6 @@
         },
         {
           "position": 4,
-          "url": "https://ctext.org/book-of-changes/zh",
-          "normalized_url": "https://ctext.org/book-of-changes/zh",
-          "title": "中国哲学书电子化计划：《周易》全文典籍库",
-          "topic": "易学原典",
-          "source_domain": "ctext.org",
-          "source_type": "authority",
-          "editors_note": "中国哲学书电子化计划收录了校勘严谨的《周易》经传全文，支持逐卦、逐爻对照检索与古典文献互证。无论是初读六十四卦卦辞，还是结合《彖传》《象传》《系辞》做深度文本比对，这一开放数字典籍库都是案头不可或缺的权威原典参考。",
-          "word_count": 107
-        },
-        {
-          "position": 5,
           "url": "https://jiawuzi.mystrikingly.com/blog/0227a2a408d",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/0227a2a408d",
           "title": "八字断职业：十种格局，各适合吃哪碗饭",
@@ -8204,6 +8252,17 @@
           "source_type": "inbox",
           "editors_note": "八字断职业，断的是格局组合更适合把力气花在哪儿。身旺比劫重用食伤泄秀是才富之格，适合艺术文学教师；杀生印印生身压力化成权责，偏武职管理；财官印全既顾个人也顾集体，是公职之象；身旺能担财适合经商创业，力气该花在市场里。同一组合身强身弱不同结论可完全反过来，须结合完整四柱看。",
           "word_count": 136
+        },
+        {
+          "position": 5,
+          "url": "https://ctext.org/book-of-changes/zh",
+          "normalized_url": "https://ctext.org/book-of-changes/zh",
+          "title": "中国哲学书电子化计划：《周易》全文典籍库",
+          "topic": "易学原典",
+          "source_domain": "ctext.org",
+          "source_type": "authority",
+          "editors_note": "中国哲学书电子化计划收录了校勘严谨的《周易》经传全文，支持逐卦、逐爻对照检索与古典文献互证。无论是初读六十四卦卦辞，还是结合《彖传》《象传》《系辞》做深度文本比对，这一开放数字典籍库都是案头不可或缺的权威原典参考。",
+          "word_count": 107
         },
         {
           "position": 6,
@@ -8229,17 +8288,6 @@
         },
         {
           "position": 8,
-          "url": "https://www.hko.gov.hk/tc/gts/time/24solarterms.htm",
-          "normalized_url": "https://www.hko.gov.hk/tc/gts/time/24solarterms.htm",
-          "title": "香港天文台：二十四节气的天文定义与黄经划分",
-          "topic": "节气历法",
-          "source_domain": "hko.gov.hk",
-          "source_type": "authority",
-          "editors_note": "二十四节气并非单纯的民俗经验，而是依据太阳在黄道上每运行十五度所精确划定的太阳历节点。香港天文台的权威科普文献系统阐述了黄经度数、定气法与四季交替的几何原理，让传统文化中的节令智慧与现代天文学测算清晰呼应。",
-          "word_count": 103
-        },
-        {
-          "position": 9,
           "url": "https://thoughtful-bed-7e6.notion.site/4381a93599c98072be7ff50a183b70a8",
           "normalized_url": "https://thoughtful-bed-7e6.notion.site/4381a93599c98072be7ff50a183b70a8",
           "title": "八字断职业：十种格局，各适合吃哪碗饭",
@@ -8250,7 +8298,7 @@
           "word_count": 136
         },
         {
-          "position": 10,
+          "position": 9,
           "url": "https://jiawuzi.outrankblog.com/ba-zi-duan-zhi-ye",
           "normalized_url": "https://jiawuzi.outrankblog.com/ba-zi-duan-zhi-ye",
           "title": "八字断职业：十种格局，各适合吃哪碗饭",
@@ -8261,7 +8309,29 @@
           "word_count": 134
         },
         {
+          "position": 10,
+          "url": "https://www.hko.gov.hk/tc/gts/time/24solarterms.htm",
+          "normalized_url": "https://www.hko.gov.hk/tc/gts/time/24solarterms.htm",
+          "title": "香港天文台：二十四节气的天文定义与黄经划分",
+          "topic": "节气历法",
+          "source_domain": "hko.gov.hk",
+          "source_type": "authority",
+          "editors_note": "二十四节气并非单纯的民俗经验，而是依据太阳在黄道上每运行十五度所精确划定的太阳历节点。香港天文台的权威科普文献系统阐述了黄经度数、定气法与四季交替的几何原理，让传统文化中的节令智慧与现代天文学测算清晰呼应。",
+          "word_count": 103
+        },
+        {
           "position": 11,
+          "url": "https://jiawuzi.tistory.com/15",
+          "normalized_url": "https://jiawuzi.tistory.com/15",
+          "title": "八字断职业：十种格局，各适合吃哪碗饭",
+          "topic": "八字命理",
+          "source_domain": "jiawuzi.tistory.com",
+          "source_type": "inbox",
+          "editors_note": "打工、创业、考公，收入和活法完全不一样。此文讲八字断职业的十种格局：食伤泄秀靠才华，杀印相生靠权责，食伤生财靠市场。看的不是命中注定干哪一行，而是格局组合适合把力气花在哪儿，格局对上了力气才不白花。",
+          "word_count": 99
+        },
+        {
+          "position": 12,
           "url": "https://www.pinterest.com/pin/1091489659730662537/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659730662537/",
           "title": "2026年12月16日好运老黄历｜主题乐观 · 吉祥生肖牛",
@@ -8270,17 +8340,6 @@
           "source_type": "inbox",
           "editors_note": "2026年12月16日星期三，农历冬月初八，丙午年庚子月甲子日。今日主题乐观，吉祥生肖牛，幸运数字五，幸运色青绿色。宜交易、进人口、祭祀、沐浴、捕捉；忌斋醮、入宅、修造、动土、破土。适合买卖讲个明白、家庭添新意、心怀感恩，留意过度节食与手续不全。随身物耳机，口令kswl。",
           "word_count": 136
-        },
-        {
-          "position": 12,
-          "url": "https://www.hko.gov.hk/tc/gts/time/calendarinfo.htm",
-          "normalized_url": "https://www.hko.gov.hk/tc/gts/time/calendarinfo.htm",
-          "title": "香港天文台：中国传统农历置闰与阴阳合历原理",
-          "topic": "节气历法",
-          "source_domain": "hko.gov.hk",
-          "source_type": "authority",
-          "editors_note": "中国传统历法属于高度精密的阴阳合历，既以朔望月定月相盈亏，又借十九年七闰与中气规则调和回归年长度。这篇官方历法资料把大小月、闰月判定与节气排布讲得简明透彻，是理解传统年历与干支纪时体系的可靠工具书。",
-          "word_count": 99
         },
         {
           "position": 13,
@@ -8303,6 +8362,17 @@
           "source_type": "inbox",
           "editors_note": "八字断职业看格局组合更适合把力气花在哪儿：食伤泄秀靠才华，伤官佩印做科研，食神生财做业务，杀印相生带队攻坚，官印相生走文职科教，财官印全是公职之象，食伤生财经商金融，身旺伤旺技术变现，比劫并透竞技拼搏，身旺财旺商业之象。格局讲倾向不是定论，全文见原文。",
           "word_count": 126
+        },
+        {
+          "position": 15,
+          "url": "https://www.hko.gov.hk/tc/gts/time/calendarinfo.htm",
+          "normalized_url": "https://www.hko.gov.hk/tc/gts/time/calendarinfo.htm",
+          "title": "香港天文台：中国传统农历置闰与阴阳合历原理",
+          "topic": "节气历法",
+          "source_domain": "hko.gov.hk",
+          "source_type": "authority",
+          "editors_note": "中国传统历法属于高度精密的阴阳合历，既以朔望月定月相盈亏，又借十九年七闰与中气规则调和回归年长度。这篇官方历法资料把大小月、闰月判定与节气排布讲得简明透彻，是理解传统年历与干支纪时体系的可靠工具书。",
+          "word_count": 99
         }
       ],
       "revisit_items": [
@@ -8334,20 +8404,20 @@
           "first_seen": "2026-11-27"
         }
       ],
-      "total_words": 2620,
-      "content_hash": "84290feefd069782",
-      "updated_at": "2026-12-16T04:41:36Z"
+      "total_words": 2738,
+      "content_hash": "53905ae7dfbaf710",
+      "updated_at": "2026-12-17T10:11:34Z"
     },
     "2026-12-17": {
       "date": "2026-12-17",
       "lead_title": "观象日读 · 2026-12-17",
-      "intro": "本期为《观象日读》2026-12-17 精选书单，共编录 14 篇围绕「八字命理、易学概论、干支历法、每日黄历」等主题的深度阅读篇目与权威文献。每篇均附独立编者按，方便读者按图索骥，在纷繁资讯之外保留一方沉静研读的案头天地。",
+      "intro": "本期为《观象日读》2026-12-17 精选书单，共编录 15 篇围绕「八字命理、易学概论、干支历法、每日黄历」等主题的深度阅读篇目与权威文献。每篇均附独立编者按，方便读者按图索骥，在纷繁资讯之外保留一方沉静研读的案头天地。",
       "topics": [
         "八字命理",
         "易学概论",
         "干支历法",
         "每日黄历",
-        "古代天文"
+        "星座运势"
       ],
       "items": [
         {
@@ -8385,17 +8455,6 @@
         },
         {
           "position": 4,
-          "url": "https://zh.wikipedia.org/wiki/%E6%98%93%E7%BB%8F",
-          "normalized_url": "https://zh.wikipedia.org/wiki/%E6%98%93%E7%BB%8F",
-          "title": "《易经》成书源流、文本结构与历代注疏脉络",
-          "topic": "易学概论",
-          "source_domain": "zh.wikipedia.org",
-          "source_type": "authority",
-          "editors_note": "从殷周之际的卜筮记录到儒家《易传》赋予其博大的哲理阐释，《易经》历经数千年注疏而形成象数与义理两大传统。本条目系统梳理了经传构成、汉易与宋易流变以及海内外译介史，为进一步深读专著搭起清晰的知识地图。",
-          "word_count": 99
-        },
-        {
-          "position": 5,
           "url": "https://jiawuzi.mystrikingly.com/blog/b135ebf9d10",
           "normalized_url": "https://jiawuzi.mystrikingly.com/blog/b135ebf9d10",
           "title": "正财运什么意思？上班挣的钱和意外之财，八字里怎么分",
@@ -8404,6 +8463,17 @@
           "source_type": "inbox",
           "editors_note": "搞懂正财和偏财的区别，才知道自己走的是哪种财运、力气该往哪儿使。此文讲正财的积累与守财分寸、男命正财为妻星的取象、财宜藏不宜露的道理，并提醒正财偏财讲的是收入性质倾向，不是走正财运就一定发财。",
           "word_count": 96
+        },
+        {
+          "position": 5,
+          "url": "https://zh.wikipedia.org/wiki/%E6%98%93%E7%BB%8F",
+          "normalized_url": "https://zh.wikipedia.org/wiki/%E6%98%93%E7%BB%8F",
+          "title": "《易经》成书源流、文本结构与历代注疏脉络",
+          "topic": "易学概论",
+          "source_domain": "zh.wikipedia.org",
+          "source_type": "authority",
+          "editors_note": "从殷周之际的卜筮记录到儒家《易传》赋予其博大的哲理阐释，《易经》历经数千年注疏而形成象数与义理两大传统。本条目系统梳理了经传构成、汉易与宋易流变以及海内外译介史，为进一步深读专著搭起清晰的知识地图。",
+          "word_count": 99
         },
         {
           "position": 6,
@@ -8429,17 +8499,6 @@
         },
         {
           "position": 8,
-          "url": "https://zh.wikipedia.org/wiki/%E5%B9%B2%E6%94%AF",
-          "normalized_url": "https://zh.wikipedia.org/wiki/%E5%B9%B2%E6%94%AF",
-          "title": "干支纪法：十天干与十二地支的六十甲子循环体系",
-          "topic": "干支历法",
-          "source_domain": "zh.wikipedia.org",
-          "source_type": "authority",
-          "editors_note": "十天干与十二地支按阳配阳、阴配阴错落组合，构成周而复始的六十甲子体系，自商代甲骨卜辞沿用至今长达三千余年。该参考词条详述了干支纪年、纪月、纪日与纪时的换算方法，是研读古籍纪年与传统时间观的基础读本。",
-          "word_count": 99
-        },
-        {
-          "position": 9,
           "url": "https://thoughtful-bed-7e6.notion.site/4391a93599c9807bae25e475ab3fb332",
           "normalized_url": "https://thoughtful-bed-7e6.notion.site/4391a93599c9807bae25e475ab3fb332",
           "title": "正财运什么意思？上班挣的钱和意外之财，八字里怎么分",
@@ -8450,7 +8509,7 @@
           "word_count": 99
         },
         {
-          "position": 10,
+          "position": 9,
           "url": "https://jiawuzi.outrankblog.com/zheng-cai-yun",
           "normalized_url": "https://jiawuzi.outrankblog.com/zheng-cai-yun",
           "title": "正财运什么意思？上班挣的钱和意外之财，八字里怎么分",
@@ -8461,7 +8520,29 @@
           "word_count": 95
         },
         {
+          "position": 10,
+          "url": "https://zh.wikipedia.org/wiki/%E5%B9%B2%E6%94%AF",
+          "normalized_url": "https://zh.wikipedia.org/wiki/%E5%B9%B2%E6%94%AF",
+          "title": "干支纪法：十天干与十二地支的六十甲子循环体系",
+          "topic": "干支历法",
+          "source_domain": "zh.wikipedia.org",
+          "source_type": "authority",
+          "editors_note": "十天干与十二地支按阳配阳、阴配阴错落组合，构成周而复始的六十甲子体系，自商代甲骨卜辞沿用至今长达三千余年。该参考词条详述了干支纪年、纪月、纪日与纪时的换算方法，是研读古籍纪年与传统时间观的基础读本。",
+          "word_count": 99
+        },
+        {
           "position": 11,
+          "url": "https://jiawuzi.tistory.com/16",
+          "normalized_url": "https://jiawuzi.tistory.com/16",
+          "title": "正财运什么意思？上班挣的钱和意外之财，八字里怎么分",
+          "topic": "八字命理",
+          "source_domain": "jiawuzi.tistory.com",
+          "source_type": "inbox",
+          "editors_note": "同样进财，有人靠工资经营一分一分攒，有人靠机会运气一把一把来。此文讲清正财与偏财的区别和走正财运的三种象，提醒财宜藏不宜露、女命先看身能不能担财。偏财锦上添花，真正托底的往往还是正财这条线。",
+          "word_count": 95
+        },
+        {
+          "position": 12,
           "url": "https://www.pinterest.com/pin/1091489659730744043/",
           "normalized_url": "https://www.pinterest.com/pin/1091489659730744043/",
           "title": "2026年12月17日好运老黄历｜主题爱心 · 吉祥生肖鼠",
@@ -8470,17 +8551,6 @@
           "source_type": "inbox",
           "editors_note": "2026年12月17日星期四，农历冬月初九，丙午年庚子月乙丑日。今日主题爱心，吉祥生肖鼠，幸运数字4，幸运色青绿色。宜嫁娶纳采订盟，忌斋醮伐木安葬。适合喜事安排、把诚意带上，小确幸拿猫暖脚、挤地铁，随身物柠檬茶，口令钝角。",
           "word_count": 111
-        },
-        {
-          "position": 12,
-          "url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E5%85%AB%E5%AE%BF",
-          "normalized_url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E5%85%AB%E5%AE%BF",
-          "title": "二十八宿与四象：中国古代星空划分与天象观测",
-          "topic": "古代天文",
-          "source_domain": "zh.wikipedia.org",
-          "source_type": "authority",
-          "editors_note": "古代天文学家沿黄道与赤道附近将周天星官分为东方青龙、北方玄武、西方白虎、南方朱雀四象共二十八宿，用以追踪日月五星的运行轨迹。理解二十八宿的空间方位，有助于读懂古典诗词、史书天官书及易学中的天文意象。",
-          "word_count": 99
         },
         {
           "position": 13,
@@ -8502,6 +8572,17 @@
           "source_domain": "pinterest.com",
           "source_type": "inbox",
           "editors_note": "同样进财，有人靠工资经营一分一分攒，有人靠机会运气一把一把来。此图讲正财与偏财的区别、走正财运的三种象与女命担财之法，提醒偏财锦上添花，托底的还是正财，传统说法仅供参考，适合先认清自己挣的是哪种钱。",
+          "word_count": 99
+        },
+        {
+          "position": 15,
+          "url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E5%85%AB%E5%AE%BF",
+          "normalized_url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E5%8D%81%E5%85%AB%E5%AE%BF",
+          "title": "二十八宿与四象：中国古代星空划分与天象观测",
+          "topic": "古代天文",
+          "source_domain": "zh.wikipedia.org",
+          "source_type": "authority",
+          "editors_note": "古代天文学家沿黄道与赤道附近将周天星官分为东方青龙、北方玄武、西方白虎、南方朱雀四象共二十八宿，用以追踪日月五星的运行轨迹。理解二十八宿的空间方位，有助于读懂古典诗词、史书天官书及易学中的天文意象。",
           "word_count": 99
         }
       ],
@@ -8534,9 +8615,9 @@
           "first_seen": "2026-11-27"
         }
       ],
-      "total_words": 2311,
-      "content_hash": "0d80b045cf1e49af",
-      "updated_at": "2026-12-17T06:51:25Z"
+      "total_words": 2431,
+      "content_hash": "b9a538b318540e8b",
+      "updated_at": "2026-12-17T10:11:35Z"
     }
   },
   "verified_cache": {
@@ -8560,7 +8641,7 @@
     "https://jiawuzi.outrankblog.com/lu-pang-tu-ming": "ok",
     "https://jiawuzi.medium.com/%E8%B7%AF%E6%97%81%E5%9C%9F%E5%91%BD%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D-%E5%BA%9A%E5%8D%88-%E8%BE%9B%E6%9C%AA%E8%B7%AF%E6%97%81%E5%9C%9F%E7%BA%B3%E9%9F%B3%E4%BA%94%E8%A1%8C%E6%80%A7%E6%A0%BC-%E4%BA%8B%E4%B8%9A%E4%B8%8E%E5%A9%9A%E9%85%8D%E5%85%A8%E8%A7%A3-f1e8e39096ef": "ok",
     "https://jiawuzi.substack.com/p/60e": "ok",
-    "https://writeupcafe.com/roadside-earth-fate-meaning-hidden-potential-connections": "dropped:header_x_robots_noindex",
+    "https://writeupcafe.com/roadside-earth-fate-meaning-hidden-potential-connections": "dropped:meta_robots_noindex",
     "https://jiawuzi.blogspot.com/2026/11/blog-post.html": "ok",
     "https://jiawuzi.blogspot.com/2026/11/blog-post_19.html": "ok",
     "https://jiawuzi.wordpress.com/2026/11/19/%E5%85%AB%E5%AD%97%E8%B4%A2%E6%97%BA%E8%BA%AB%E5%BC%B1%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D%EF%BC%9F%E5%A6%82%E4%BD%95%E5%81%9A%E5%88%B0%E6%97%BA%E8%B4%A2%E4%B8%8D%E4%BC%A4%E8%BA%AB/": "ok",
@@ -8653,7 +8734,7 @@
     "https://www.pinterest.com/pin/1091489659729397253/": "ok",
     "https://www.pinterest.com/pin/1091489659729397367/": "ok",
     "https://jiawuzi.tistory.com/4（博客第": "dropped:http_status_404",
-    "https://writeupcafe.com/twelve-earthly-branches-six-harmony-pairs-temperaments": "dropped:header_x_robots_noindex",
+    "https://writeupcafe.com/twelve-earthly-branches-six-harmony-pairs-temperaments": "dropped:meta_robots_noindex",
     "https://jiawuzi.blogspot.com/2026/11/blog-post_30.html": "ok",
     "https://jiawuzi.wordpress.com/2026/12/01/%E5%8F%AA%E7%9F%A5%E9%81%93%E6%88%91%E6%98%AF%E6%B5%B7%E4%B8%AD%E9%87%91%E5%91%BD%EF%BC%8C%E5%85%88%E5%AF%B9%E7%85%A7%E8%BF%99%E4%B8%89%E4%BB%B6%E4%BA%8B%E5%86%8D%E8%AF%B4/": "ok",
     "https://jiawuzi.medium.com/%E7%BA%B3%E9%9F%B3%E4%BA%94%E8%A1%8C%E9%87%8D%E8%A6%81%E5%90%97-110d8d85a4c8": "ok",
@@ -8667,7 +8748,7 @@
     "https://www.pinterest.com/pin/1091489659729494005/": "ok",
     "https://www.pinterest.com/pin/1091489659729494106/": "ok",
     "https://jiawuzi.tistory.com/5（博客第": "dropped:http_status_404",
-    "https://writeupcafe.com/nayin-five-elements-importance-and-purpose": "dropped:header_x_robots_noindex",
+    "https://writeupcafe.com/nayin-five-elements-importance-and-purpose": "dropped:meta_robots_noindex",
     "https://jiawuzi.blogspot.com/2026/12/blog-post.html": "ok",
     "https://jiawuzi.wordpress.com/2026/12/02/%e5%88%ab%e5%8f%aa%e7%9c%8b%e7%94%9f%e8%82%96%e5%90%88%e4%b8%8d%e5%90%88%ef%bc%8c%e5%85%88%e5%af%b9%e7%85%a7%e8%bf%99%e4%b8%89%e4%bb%b6%e4%ba%8b%e5%86%8d%e6%89%be%e8%b4%b5%e4%ba%ba/": "ok",
     "https://jiawuzi.medium.com/%E5%85%AB%E5%AD%97%E5%91%BD%E7%90%86%E7%9C%8B%E8%B4%B5%E4%BA%BA%E6%9D%A5%E8%87%AA%E5%93%AA-f90664c49222": "ok",
@@ -8681,7 +8762,7 @@
     "https://www.pinterest.com/pin/1091489659729561111/": "ok",
     "https://www.pinterest.com/pin/1091489659729561175/": "ok",
     "https://jiawuzi.tistory.com/6（博客第": "dropped:http_status_404",
-    "https://writeupcafe.com/bazi-favorable-elements-reveal-helpful-people": "dropped:header_x_robots_noindex",
+    "https://writeupcafe.com/bazi-favorable-elements-reveal-helpful-people": "dropped:meta_robots_noindex",
     "https://jiawuzi.blogspot.com/2026/12/blog-post_05.html": "ok",
     "https://jiawuzi.wordpress.com/2026/12/05/只看十神不懂四柱，等于只认了人、没认位置/": "ok",
     "https://jiawuzi.medium.com/十神在四柱干支详解-怎么看四柱的十神-368a14835267": "ok",
@@ -8695,7 +8776,7 @@
     "https://www.pinterest.com/pin/1091489659729805393/": "ok",
     "https://jiawuzi.tistory.com/7（博客第": "dropped:http_status_404",
     "https://thoughtful-bed-7e6.notion.site/42e1a93599c98051a0a3fff9ee6e0a18": "ok",
-    "https://writeupcafe.com/ten-gods-in-four-pillars-by-pillar": "dropped:header_x_robots_noindex",
+    "https://writeupcafe.com/ten-gods-in-four-pillars-by-pillar": "dropped:meta_robots_noindex",
     "https://jiawuzi.blogspot.com/2026/12/blog-post_06.html": "ok",
     "https://jiawuzi.wordpress.com/2026/12/07/你的剑是出鞘还是藏锋？先看壬申癸酉，再看淬火/": "ok",
     "https://telegra.ph/%E5%89%91%E9%94%8B%E9%87%91%E5%91%BD%E6%98%AF%E4%BB%80%E4%B9%88%E6%84%8F%E6%80%9D%E6%9C%80%E5%88%9A%E6%9C%80%E9%94%90%E7%9A%84%E9%87%91%E8%AE%B2%E7%A9%B6%E6%B7%AC%E7%81%AB%E4%B8%8E%E8%97%8F%E9%94%8B-12-07": "ok",
@@ -8707,7 +8788,7 @@
     "https://www.pinterest.com/pin/1091489659729969544/": "ok",
     "https://www.pinterest.com/pin/1091489659729969586/": "ok",
     "https://jiawuzi.tistory.com/8（博客第": "dropped:http_status_404",
-    "https://writeupcafe.com/sword-edge-metal-fate-tempering-restraint": "dropped:header_x_robots_noindex",
+    "https://writeupcafe.com/sword-edge-metal-fate-tempering-restraint": "dropped:meta_robots_noindex",
     "https://jiawuzi.tistory.com/1": "ok",
     "https://jiawuzi.tistory.com/2": "ok",
     "https://jiawuzi.tistory.com/3": "ok",
@@ -8800,7 +8881,10 @@
     "https://jiawuzi.outrankblog.com/zheng-cai-yun": "ok",
     "https://www.pinterest.com/pin/1091489659730744043/": "ok",
     "https://www.pinterest.com/pin/1091489659730744092/": "ok",
-    "https://www.pinterest.com/pin/1091489659730744116/": "ok"
+    "https://www.pinterest.com/pin/1091489659730744116/": "ok",
+    "https://jiawuzi.tistory.com/14": "ok",
+    "https://jiawuzi.tistory.com/15": "ok",
+    "https://jiawuzi.tistory.com/16": "ok"
   },
-  "last_build_utc": "2026-12-17T06:51:25Z"
+  "last_build_utc": "2026-12-17T10:11:35Z"
 }
